@@ -223,6 +223,21 @@ body {
   .site-mob ul li a{display:block;padding:16px 30px;color:#0d2144;text-decoration:none;font-family:'Tajawal',sans-serif;font-size:1.1rem;font-weight:500;}
   .site-mob-close{position:absolute;top:18px;left:20px;background:none;border:none;font-size:1.4rem;color:#4a6fa5;cursor:pointer;font-family:'Tajawal',sans-serif;}
   @media(max-width:768px){.site-nav-links{display:none;}.site-nav-ham{display:flex;}.site-nav{padding:12px 20px;}}
+
+/* FEATURED CARD */
+.featured-wrap{max-width:1020px;margin:48px auto 0;padding:0 20px;}
+.featured-label{text-align:center;font-size:12px;letter-spacing:2px;color:var(--text-light);margin-bottom:20px;}
+.featured-card{background:linear-gradient(135deg,#0f0a1e 0%,#160a28 50%,#0a0f1e 100%);border:1px solid rgba(139,92,246,0.3);border-radius:24px;padding:36px;display:flex;justify-content:space-between;align-items:center;gap:24px;cursor:pointer;transition:all 0.35s;position:relative;overflow:hidden;text-decoration:none;}
+.featured-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 20% 50%,rgba(139,92,246,0.14),transparent 60%);pointer-events:none;}
+.featured-card:hover{transform:translateY(-5px);border-color:rgba(139,92,246,0.55);box-shadow:0 20px 60px rgba(139,92,246,0.15);}
+.featured-icon{font-size:58px;filter:drop-shadow(0 0 20px rgba(139,92,246,0.7));flex-shrink:0;}
+.featured-info{flex:1;position:relative;z-index:1;}
+.featured-info h2{font-family:'Amiri',serif;font-size:1.8rem;color:#e2eaff;margin-bottom:8px;}
+.featured-info p{color:#7a8aaa;line-height:1.9;font-size:0.93rem;margin-bottom:14px;}
+.featured-badge{display:inline-block;background:rgba(139,92,246,0.14);border:1px solid rgba(139,92,246,0.3);color:#c4b5fd;padding:4px 14px;border-radius:50px;font-size:11px;letter-spacing:1px;}
+.featured-cta{background:rgba(139,92,246,0.18);border:1px solid rgba(139,92,246,0.4);color:#c4b5fd;padding:12px 26px;border-radius:50px;font-family:'Tajawal',sans-serif;font-size:0.93rem;white-space:nowrap;transition:all 0.3s;text-decoration:none;position:relative;z-index:1;}
+.featured-cta:hover{background:rgba(139,92,246,0.3);}
+@media(max-width:640px){.featured-card{flex-direction:column;text-align:center;padding:28px 20px;}.featured-icon{font-size:48px;}.featured-info h2{font-size:1.5rem;}}
 </style>
 </head>
 <body>
@@ -258,7 +273,6 @@ body {
 
 <div class="stars" id="stars"></div>
 
-<a href="/" class="back-btn">← العودة للموقع</a>
 
 <div class="hero">
   <div class="hero-badge">✦ عالم ممكنون التفاعلي ✦</div>
@@ -269,12 +283,12 @@ body {
 
 <div class="stats-row">
   <div class="stat-item">
-    <div class="stat-num">4</div>
-    <div class="stat-label">ألعاب متاحة</div>
+    <div class="stat-num">7</div>
+    <div class="stat-label">تجارب</div>
   </div>
   <div class="stat-item">
-    <div class="stat-num">2</div>
-    <div class="stat-label">قريباً</div>
+    <div class="stat-num">5</div>
+    <div class="stat-label">أبعاد</div>
   </div>
   <div class="stat-item">
     <div class="stat-num">∞</div>
@@ -282,11 +296,25 @@ body {
   </div>
 </div>
 
+<!-- FEATURED: بوابة الأبعاد -->
+<div class="featured-wrap">
+  <div class="featured-label">◈ التجربة المميزة ◈</div>
+  <a href="/dimensions.html" class="featured-card">
+    <span class="featured-icon">🔮</span>
+    <div class="featured-info">
+      <h2>بوابة الأبعاد</h2>
+      <p>رحلة عبور عبر 5 أبعاد — اكتشفي أين تسكنين الآن، وأين تتجنّبين، وأين يُناديكِ</p>
+      <span class="featured-badge">للمتقدمات · 10 مواقف · خريطة أبعادكِ</span>
+    </div>
+    <span class="featured-cta">ادخلي البوابة ←</span>
+  </a>
+</div>
+
 <div class="games-section">
   <div class="section-title">
-    <div class="section-label">◈ ألعاب الوعي الذاتي ◈</div>
-    <h2>استكشف أعماق ذاتك</h2>
-    <p>ادخل إلى طبقات لا وعيك — تجارب تفاعلية صُممت لتكشف ما لا تعرفه عن نفسك</p>
+    <div class="section-label">◈ ألعاب الاكتشاف ◈</div>
+    <h2>استكشفي طبقات ذاتكِ</h2>
+    <p>ادخلي إلى أعماق لا وعيكِ — تجارب تفاعلية تكشف ما لا تعرفينه عن نفسكِ</p>
   </div>
 
   <div class="games-grid">
@@ -367,16 +395,6 @@ body {
       </div>
     </div>
 
-    <!-- بوابة الأبعاد العليا -->
-    <div class="game-card" style="--card-glow: radial-gradient(circle at 50% 0%, rgba(168,85,247,0.1), transparent 70%)">
-      <div class="card-accent" style="background: linear-gradient(90deg, rgba(168,85,247,0.25), rgba(192,132,252,0.15))"></div>
-      <div class="card-body">
-        <span class="game-card-icon">🔮</span>
-        <h3>بوابة الأبعاد العليا</h3>
-        <p>للمتقدمين فقط — تجربة تأملية تفاعلية تأخذك خارج حدود العقل المعتاد</p>
-        <span class="soon-badge"><span class="pulse-dot"></span> قريباً</span>
-      </div>
-    </div>
 
   </div>
 </div>

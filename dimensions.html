@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بوابة الأبعاد — اعزيزة السباعي</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3NTLD95974"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-3NTLD95974');</script>
+<meta name="description" content="بوابة الأبعاد — رحلة عبور عبر أبعاد وجودك. اكتشف أين تسكن الآن، وأين تتجنب، وأين يُناديك.">
+<meta property="og:title" content="بوابة الأبعاد — اعزيزة السباعي">
+<meta property="og:description" content="رحلة عبور عبر أبعاد الجسد، العاطفة، العقل، النفس، الروح — خريطة أبعادك في مرحلتك الحالية">
+<meta property="og:url" content="https://azizasoubai.com/dimensions.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://azizasoubai.com/aziza-photo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="بوابة الأبعاد — اعزيزة السباعي">
+<meta name="twitter:description" content="رحلة عبور عبر أبعاد وجودك. اكتشف أين تسكن الآن.">
+<meta name="twitter:image" content="https://azizasoubai.com/aziza-photo.jpg">
+<link rel="canonical" href="https://azizasoubai.com/dimensions.html">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+
+/* NAVBAR */
+.site-nav{position:fixed;top:0;width:100%;z-index:1000;background:rgba(7,11,24,0.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(139,92,246,0.15);padding:14px 32px;display:flex;justify-content:space-between;align-items:center;}
+.site-nav-logo{font-family:'Amiri',serif;font-size:1.3rem;color:#e2eaff;text-decoration:none;font-weight:700;}
+.site-nav-links{display:flex;gap:24px;list-style:none;}
+.site-nav-links a{color:#94a3c0;text-decoration:none;font-size:14px;font-family:'Tajawal',sans-serif;transition:color 0.2s;}
+.site-nav-links a:hover{color:#c4b5fd;}
+.snHam-btn{display:none;background:none;border:none;cursor:pointer;padding:4px;}
+.site-mob{display:none;position:fixed;inset:0;background:rgba(7,11,24,0.98);z-index:2000;flex-direction:column;align-items:center;justify-content:center;gap:28px;}
+.site-mob.open{display:flex;}
+.site-mob a{font-size:1.3rem;color:#e2eaff;text-decoration:none;font-family:'Tajawal',sans-serif;}
+.snClose-btn{position:absolute;top:20px;left:20px;background:none;border:none;font-size:1.5rem;cursor:pointer;color:#94a3c0;}
+@media(max-width:768px){.site-nav-links{display:none;}.snHam-btn{display:block;}}
+@media(max-width:480px){.site-nav{padding:12px 20px;}}
+
+body{
+  font-family:'Tajawal',sans-serif;
+  background:#070b18;
+  color:#e2eaff;
+  min-height:100vh;
+  overflow-x:hidden;
+  padding-top:72px;
+}
+
+/* STARS */
+#stars{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;}
+.star{position:absolute;border-radius:50%;background:rgba(180,200,255,0.6);animation:twinkle var(--d,3s) ease-in-out infinite alternate;}
+@keyframes twinkle{from{opacity:0.1;transform:scale(1);}to{opacity:0.8;transform:scale(1.6);}}
+
+/* SCREENS */
+.screen{display:none;min-height:calc(100vh - 72px);padding:40px 16px 60px;position:relative;z-index:1;flex-direction:column;align-items:center;justify-content:center;}
+.screen.active{display:flex;animation:fadeIn 0.5s ease;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:translateY(0);}}
+
+/* ── INTRO ── */
+.intro-wrap{text-align:center;max-width:580px;width:100%;}
+.portal-orb{font-size:72px;display:block;margin:0 auto 28px;animation:float 4s ease-in-out infinite;filter:drop-shadow(0 0 24px rgba(139,92,246,0.7));}
+@keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-14px);}}
+.intro-badge{display:inline-block;background:rgba(139,92,246,0.12);border:1px solid rgba(139,92,246,0.3);color:#c4b5fd;padding:5px 18px;border-radius:50px;font-size:12px;letter-spacing:2px;margin-bottom:18px;}
+.intro-wrap h1{font-family:'Amiri',serif;font-size:clamp(2.2rem,6vw,3.4rem);color:#e2eaff;margin-bottom:12px;line-height:1.3;}
+.intro-wrap h1 span{color:#c4b5fd;}
+.intro-desc{color:#7080a0;line-height:2;font-size:0.95rem;margin-bottom:28px;}
+.intro-quote{border:1px solid rgba(139,92,246,0.2);background:rgba(139,92,246,0.05);border-radius:16px;padding:22px 24px;margin:0 auto 32px;text-align:right;line-height:2.3;color:#94a3b8;font-size:0.93rem;}
+.start-btn{background:linear-gradient(135deg,#8b5cf6,#6366f1);color:#fff;border:none;border-radius:50px;padding:16px 48px;font-family:'Tajawal',sans-serif;font-size:1.05rem;font-weight:600;cursor:pointer;box-shadow:0 8px 32px rgba(139,92,246,0.4);transition:all 0.3s;letter-spacing:0.5px;}
+.start-btn:hover{transform:translateY(-3px);box-shadow:0 12px 40px rgba(139,92,246,0.55);}
+
+/* ── PROGRESS ── */
+.progress-wrap{display:flex;gap:10px;margin-bottom:36px;align-items:center;}
+.prog-dot{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.12);transition:all 0.4s;}
+.prog-dot.done{background:var(--gc,#8b5cf6);}
+.prog-dot.active{background:var(--gc,#8b5cf6);transform:scale(1.5);box-shadow:0 0 8px var(--gc,#8b5cf6);}
+
+/* ── GATE SCREEN ── */
+.gate-wrap{max-width:600px;width:100%;}
+.gate-label{display:flex;align-items:center;gap:14px;margin-bottom:28px;}
+.gate-icon-big{font-size:36px;filter:drop-shadow(0 0 12px var(--gc,#8b5cf6));}
+.gate-name-txt{font-family:'Amiri',serif;font-size:1.45rem;color:var(--gc,#c4b5fd);}
+.gate-num-txt{font-size:11px;color:rgba(255,255,255,0.35);letter-spacing:1.5px;margin-top:3px;}
+.situation-card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:18px;padding:26px 24px 28px;margin-bottom:18px;}
+.situation-label{font-size:11px;letter-spacing:2px;color:var(--gc,#8b5cf6);margin-bottom:14px;opacity:0.75;}
+.situation-text{font-size:1.02rem;line-height:2.1;color:#cdd8ef;}
+.choices-wrap{display:flex;flex-direction:column;gap:11px;}
+.choice-btn{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.09);border-radius:13px;padding:15px 18px;text-align:right;cursor:pointer;font-family:'Tajawal',sans-serif;font-size:0.93rem;color:#b0bcd8;transition:all 0.22s;display:flex;align-items:center;gap:12px;width:100%;}
+.choice-btn:hover{border-color:rgba(var(--gc-rgb,139,92,246),0.4);color:#e2eaff;transform:translateX(-4px);background:rgba(var(--gc-rgb,139,92,246),0.08);}
+.choice-dot{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,0.18);flex-shrink:0;transition:background 0.22s;}
+.choice-btn:hover .choice-dot{background:var(--gc,#8b5cf6);}
+
+/* ── GATE 6 ── */
+.gate6-wrap{max-width:540px;width:100%;text-align:center;}
+.gate6-orb{font-size:52px;margin-bottom:18px;filter:drop-shadow(0 0 18px rgba(251,191,36,0.6));display:block;animation:float 3s ease-in-out infinite;}
+.gate6-title{font-family:'Amiri',serif;font-size:1.9rem;color:#fbbf24;margin-bottom:12px;}
+.gate6-desc{color:#7080a0;line-height:2;margin-bottom:28px;font-size:0.93rem;}
+.gate6-question{background:rgba(251,191,36,0.05);border:1px solid rgba(251,191,36,0.18);border-radius:16px;padding:22px;font-size:1rem;color:#cdd8ef;line-height:2.2;margin-bottom:26px;}
+.gate6-choices{display:flex;flex-direction:column;gap:11px;}
+.gate6-btn{background:rgba(251,191,36,0.04);border:1px solid rgba(251,191,36,0.18);border-radius:12px;padding:15px 18px;cursor:pointer;font-family:'Tajawal',sans-serif;font-size:0.93rem;color:#b0bcd8;transition:all 0.22s;text-align:right;width:100%;}
+.gate6-btn:hover{background:rgba(251,191,36,0.1);border-color:rgba(251,191,36,0.4);color:#e2eaff;}
+
+/* ── GATE 7 ── */
+.gate7-wrap{max-width:520px;width:100%;text-align:center;}
+.gate7-orb{font-size:62px;margin-bottom:28px;display:block;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 0 24px rgba(200,220,255,0.3));}
+.gate7-text{font-family:'Amiri',serif;font-size:1.15rem;line-height:2.6;color:#b8c8e8;}
+.gate7-text p{margin-bottom:4px;}
+.gate7-text p.spacer{margin-bottom:16px;}
+.gate7-continue{margin-top:40px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);border-radius:50px;padding:13px 36px;color:#94a3c0;font-family:'Tajawal',sans-serif;font-size:0.93rem;cursor:pointer;transition:all 0.3s;}
+.gate7-continue:hover{background:rgba(255,255,255,0.1);color:#e2eaff;}
+
+/* ── RESULTS ── */
+.results-wrap{max-width:620px;width:100%;text-align:center;}
+.results-title{font-family:'Amiri',serif;font-size:clamp(1.8rem,5vw,2.4rem);color:#e2eaff;margin-bottom:6px;}
+.results-sub{color:#57647a;font-size:0.88rem;margin-bottom:36px;}
+.result-cards{display:flex;flex-direction:column;gap:14px;margin-bottom:28px;text-align:right;}
+.result-card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:16px;padding:22px 22px 22px 26px;opacity:0;animation:cardIn 0.55s ease forwards;}
+.result-card:nth-child(1){animation-delay:0.15s;border-right:3px solid var(--c1,#8b5cf6);}
+.result-card:nth-child(2){animation-delay:0.4s;border-right:3px solid var(--c2,#f43f5e);}
+.result-card:nth-child(3){animation-delay:0.65s;border-right:3px solid var(--c3,#06b6d4);}
+@keyframes cardIn{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:translateY(0);}}
+.result-type{font-size:11px;letter-spacing:2px;margin-bottom:7px;opacity:0.65;}
+.result-dim{font-family:'Amiri',serif;font-size:1.35rem;margin-bottom:10px;}
+.result-text{font-size:0.88rem;line-height:2.1;color:#7080a0;}
+.gate7-reveal{background:rgba(255,255,255,0.025);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:26px;margin-bottom:28px;text-align:right;opacity:0;animation:cardIn 0.55s ease 0.9s forwards;}
+.g7r-label{font-size:11px;letter-spacing:2px;color:rgba(255,255,255,0.3);margin-bottom:14px;}
+.g7r-text{font-family:'Amiri',serif;font-size:0.98rem;line-height:2.5;color:#8898b8;}
+.results-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;padding-top:4px;}
+.btn-restart{background:rgba(139,92,246,0.12);border:1px solid rgba(139,92,246,0.28);color:#c4b5fd;border-radius:50px;padding:12px 26px;font-family:'Tajawal',sans-serif;font-size:0.93rem;cursor:pointer;transition:all 0.3s;}
+.btn-restart:hover{background:rgba(139,92,246,0.22);}
+.btn-games{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);color:#7080a0;border-radius:50px;padding:12px 26px;font-family:'Tajawal',sans-serif;font-size:0.93rem;text-decoration:none;transition:all 0.3s;display:inline-block;}
+.btn-games:hover{color:#e2eaff;border-color:rgba(255,255,255,0.22);}
+
+@media(max-width:480px){
+  .situation-card{padding:18px;}
+  .intro-quote{padding:18px 16px;}
+}
+</style>
+</head>
+<body>
+
+<div id="stars"></div>
+
+<!-- NAVBAR -->
+<nav class="site-nav">
+  <a href="/" class="site-nav-logo">اعزيزة السباعي</a>
+  <ul class="site-nav-links">
+    <li><a href="/about.html">من أنا</a></li>
+    <li><a href="/minhaj.html">المنهج</a></li>
+    <li><a href="/articles.html">المدونة</a></li>
+    <li><a href="/book111.html">الكتاب</a></li>
+    <li><a href="/isdaraat.html">الإصدارات</a></li>
+    <li><a href="/game.html">الألعاب</a></li>
+    <li><a href="/#contact">تواصل</a></li>
+  </ul>
+  <button class="snHam-btn" id="snHam" aria-label="القائمة">
+    <svg width="22" height="18" viewBox="0 0 22 18" fill="none">
+      <rect y="0" width="22" height="2.5" rx="1.25" fill="#c4b5fd"/>
+      <rect y="7.75" width="22" height="2.5" rx="1.25" fill="#c4b5fd"/>
+      <rect y="15.5" width="22" height="2.5" rx="1.25" fill="#c4b5fd"/>
+    </svg>
+  </button>
+</nav>
+<div class="site-mob" id="snMob">
+  <button class="snClose-btn" id="snClose">✕</button>
+  <a href="/" onclick="snClose2()">الرئيسية</a>
+  <a href="/about.html" onclick="snClose2()">من أنا</a>
+  <a href="/minhaj.html" onclick="snClose2()">المنهج</a>
+  <a href="/articles.html" onclick="snClose2()">المدونة</a>
+  <a href="/book111.html" onclick="snClose2()">الكتاب</a>
+  <a href="/isdaraat.html" onclick="snClose2()">الإصدارات</a>
+  <a href="/game.html" onclick="snClose2()">الألعاب</a>
+  <a href="/#contact" onclick="snClose2()">تواصل</a>
+</div>
+
+<!-- ── INTRO ── -->
+<div id="intro" class="screen active">
+  <div class="intro-wrap">
+    <span class="portal-orb">🔮</span>
+    <div class="intro-badge">تجربة متقدمة</div>
+    <h1>بوابة <span>الأبعاد</span></h1>
+    <p class="intro-desc">لن تُسأل أسئلة. ستُعرض عليك مواقف، وستختار ما تتركه وما تحمله.</p>
+    <div class="intro-quote">
+      <p>تقف أمام بوابة.</p>
+      <p>ليست بوابة مكان، بل بوابة طبقة من طبقات وجودك.</p>
+      <p>كل اختيار يفتح زاوية مختلفة.</p>
+      <p>في النهاية لن تحصل على حكم،</p>
+      <p>بل على خريطة: أين تسكن الآن، وأين تتجنّب، وأين يُناديك.</p>
+    </div>
+    <button class="start-btn" onclick="startGame()">ادخل البوابة</button>
+  </div>
+</div>
+
+<!-- ── GATE SCREEN ── -->
+<div id="gate-screen" class="screen">
+  <div class="progress-wrap" id="progress"></div>
+  <div class="gate-wrap" id="gate-content"></div>
+</div>
+
+<!-- ── GATE 6: بُعد الضوء ── -->
+<div id="gate6-screen" class="screen">
+  <div class="gate6-wrap">
+    <span class="gate6-orb">✨</span>
+    <div class="gate6-title">بُعد الضوء</div>
+    <div class="gate6-desc">وصلتِ إلى بُعد لا يُرى بسهولة.<br>سؤال واحد فقط. لا إجابة صحيحة.</div>
+    <div class="gate6-question">
+      جزء منكِ يريد أن يُرى.<br>
+      جزء آخر يخاف من النور.<br><br>
+      أيّهما تختارين أن يحمله النور؟
+    </div>
+    <div class="gate6-choices">
+      <button class="gate6-btn" onclick="gate6Choose()">الجزء الذي يريد أن يُرى</button>
+      <button class="gate6-btn" onclick="gate6Choose()">الجزء الخائف — ليتعافى في النور</button>
+      <button class="gate6-btn" onclick="gate6Choose()">أتركهما معًا دون أن أختار</button>
+    </div>
+  </div>
+</div>
+
+<!-- ── GATE 7: ما بعد الذات ── -->
+<div id="gate7-screen" class="screen">
+  <div class="gate7-wrap">
+    <span class="gate7-orb">🌌</span>
+    <div class="gate7-text">
+      <p>من أنتِ حين لا تُعرّفين نفسكِ بأي شيء؟</p>
+      <p>لا جسد يحمل، ولا شعور يضغط،</p>
+      <p class="spacer">ولا قصة تُروى، ولا خوف يُوجّه.</p>
+      <p class="spacer">فقط وجود.</p>
+      <p>هذا البُعد لا يُسكن. يُزار فقط.</p>
+      <p class="spacer">وأنتِ زُرتِه.</p>
+      <p>الآن يمكنكِ العودة،</p>
+      <p>لكنكِ لن تعودي كما كنتِ.</p>
+    </div>
+    <button class="gate7-continue" onclick="showResults()">↓ أرى خريطتي</button>
+  </div>
+</div>
+
+<!-- ── RESULTS ── -->
+<div id="results-screen" class="screen">
+  <div class="results-wrap" id="results-content"></div>
+</div>
+
+<script>
+const GATES = [
+  {
+    id:'body', label:'بُعد الجسد', icon:'🌿', color:'#22c55e', rgb:'34,197,94',
+    questions:[
+      {
+        text:'تقف أمام مرآة. جسدكِ ظاهر فيها، لكنه يحمل شيئًا لم تعودي تحتاجينه. ماذا تفعلين؟',
+        choices:[
+          {text:'أترك المرآة وأمشي', score:1},
+          {text:'أنظر في عينيّ حتى أرى ما يحمله الجسد', score:2},
+          {text:'أغطي المرآة وأستمر', score:0}
+        ]
+      },
+      {
+        text:'جسدكِ متعب. يطلب منكِ شيئًا بسيطًا، لكنكِ مشغولة. كيف تردّين؟',
+        choices:[
+          {text:'أستمع لما يطلبه وأعطيه', score:2},
+          {text:'أعده أنني سأعتني به لاحقًا', score:1},
+          {text:'أتجاهل النداء وأكمل', score:0}
+        ]
+      }
+    ],
+    results:{
+      inhabit:'تسكنين في بُعد الجسد.\nتشعرين بما يحدث فيكِ قبل أن تُسمّيه.\nالجسد ليس عبئًا هنا، بل لغة تتكلمين بها مع العالم.',
+      avoid:'تتجنّبين بُعد الجسد.\nكأنكِ تعيشين فوقه لا فيه.\nالجسد ينتظركِ، لا ليُعاقبكِ، بل ليحمل ما لم تعودي قادرةً على حمله وحدكِ.',
+      calling:'بُعد الجسد يناديكِ.\nليس ليرجعكِ للوراء، بل ليُعيدكِ إلى ما هو حقيقي الآن.\nالنداء خفيف، لكنه مستمر.'
+    }
+  },
+  {
+    id:'emotion', label:'بُعد العاطفة', icon:'💧', color:'#f43f5e', rgb:'244,63,94',
+    questions:[
+      {
+        text:'شعور قديم يطرق الباب. تعرفينه جيدًا. ماذا تفعلين؟',
+        choices:[
+          {text:'أفتح الباب وأجلس معه لحظة', score:2},
+          {text:'أفتح الباب لكن أبقى واقفة', score:1},
+          {text:'لا أفتح، وأقول له «ليس الآن»', score:0}
+        ]
+      },
+      {
+        text:'ترين شخصًا يُثير فيكِ شعورًا قويًا (غضب، حنين، خوف). كيف تتصرفين؟',
+        choices:[
+          {text:'أسمّي الشعور بصوت عالٍ داخليًا', score:2},
+          {text:'ألاحظه وأكمل حياتي', score:1},
+          {text:'أغيّر الموضوع فورًا', score:0}
+        ]
+      }
+    ],
+    results:{
+      inhabit:'تسكنين في بُعد العاطفة.\nتشعرين بقوة، وتعرفين أن الشعور ليس ضعفًا.\nهنا تتحرك الحياة من خلالكِ، لا رغمكِ.',
+      avoid:'تتجنّبين بُعد العاطفة.\nتُفضّلين أن تبقى الأمور واضحة ومنطقية.\nلكن بعض المشاعر ما زالت تنتظر أن تُرى، لا أن تُحلّ.',
+      calling:'بُعد العاطفة يناديكِ.\nليس ليغرقكِ، بل ليُذكّركِ أن هناك شيئًا لم يُكتمل بعد.\nالنداء ليس عاجلًا، لكنه صادق.'
+    }
+  },
+  {
+    id:'mind', label:'بُعد العقل', icon:'🌀', color:'#06b6d4', rgb:'6,182,212',
+    questions:[
+      {
+        text:'قصة قديمة عن نفسكِ تتكرر في رأسكِ منذ سنوات. ماذا تفعلين بها؟',
+        choices:[
+          {text:'أوقفها وأسأل: «هل ما زالت حقيقية؟»', score:2},
+          {text:'أسمعها لكن لا أصدّقها تمامًا', score:1},
+          {text:'أتركها تعمل في الخلفية', score:0}
+        ]
+      },
+      {
+        text:'يأتيكِ تفسير جاهز لموقف معقّد. كيف تتعاملين معه؟',
+        choices:[
+          {text:'أرفض التفسير الجاهز وأبحث عن ما لا أعرفه', score:2},
+          {text:'أقبله مؤقتًا', score:1},
+          {text:'أتمسك به لأنه مريح', score:0}
+        ]
+      }
+    ],
+    results:{
+      inhabit:'تسكنين في بُعد العقل.\nتُحلّلين، تُرتّبين، وتبحثين عن المعنى.\nهذا سكنكِ الحالي. يمنحكِ وضوحًا، لكنه قد يُبعدكِ أحيانًا عن الإحساس المباشر.',
+      avoid:'تتجنّبين بُعد العقل.\nتُفضّلين أن تعيشي دون أن تُفكّكي كل شيء.\nالعقل لا يُطالبكِ بالسيطرة، بل بمساحة صغيرة فقط.',
+      calling:'بُعد العقل يناديكِ.\nليس ليُعطيكِ إجابات، بل ليُساعدكِ على رؤية ما تفعلينه دون وعي.\nالنداء هادئ، لكنه يفتح بابًا.'
+    }
+  },
+  {
+    id:'self', label:'بُعد النفس', icon:'🔥', color:'#f59e0b', rgb:'245,158,11',
+    questions:[
+      {
+        text:'جزء منكِ يريد أن يتحرك، وجزء آخر يخاف. إلى أين تميلين؟',
+        choices:[
+          {text:'أمشي مع الجزء الذي يريد رغم الخوف', score:2},
+          {text:'أبقى في الوسط أراقب', score:1},
+          {text:'أختار الجزء الآمن', score:0}
+        ]
+      },
+      {
+        text:'تُعرض عليكِ حرية كاملة، لكن بدون ضمانات. ماذا تختارين؟',
+        choices:[
+          {text:'أختار الحرية وأتحمّل النتيجة', score:2},
+          {text:'أختار جزءًا من الحرية فقط', score:1},
+          {text:'أختار الأمان المعروف', score:0}
+        ]
+      }
+    ],
+    results:{
+      inhabit:'تسكنين في بُعد النفس.\nتعرفين ما تريدين، وتتحركين نحوه حتى لو كان الطريق غير واضح.\nهنا الإرادة ليست عنفًا، بل حضورًا.',
+      avoid:'تتجنّبين بُعد النفس.\nتُفضّلين أن تبقى الأمور كما هي، حتى لو كانت ضيقة.\nالنفس لا تُجبركِ، لكنها تسأل: إلى متى؟',
+      calling:'بُعد النفس يناديكِ.\nالجزء الذي يريد أن يتحرك رغم الخوف.\nالنداء ليس أمرًا. هو مجرد باب مفتوح.'
+    }
+  },
+  {
+    id:'spirit', label:'بُعد الروح', icon:'✨', color:'#8b5cf6', rgb:'139,92,246',
+    questions:[
+      {
+        text:'يسكت كل شيء حولكِ. لا صوت، لا فكرة. ماذا تفعلين؟',
+        choices:[
+          {text:'أبقى في الصمت وأستمع', score:2},
+          {text:'أحاول ملء الصمت بشيء', score:1},
+          {text:'أخرج من المكان فورًا', score:0}
+        ]
+      },
+      {
+        text:'نور خافت يظهر أمامكِ. لا يُجبركِ على شيء. كيف تتعاملين معه؟',
+        choices:[
+          {text:'أقترب منه دون أن أمسكه', score:2},
+          {text:'أنظر إليه من بعيد', score:1},
+          {text:'أدير ظهري', score:0}
+        ]
+      }
+    ],
+    results:{
+      inhabit:'تسكنين في بُعد الروح.\nتسمعين أكثر مما تتكلمين، وترين ما لا يُقال.\nهذا سكنكِ الحالي. ليس سجنًا ولا تاجًا. مجرد المكان الذي تقفين فيه الآن.',
+      avoid:'تتجنّبين بُعد الروح.\nتُفضّلين أن تبقى في ما هو ملموس وواضح.\nالروح لا تُطالبكِ بالابتعاد عن العالم، بل بالعودة إليه بوعي أعمق.',
+      calling:'بُعد الروح يناديكِ.\nليس ليأخذكِ بعيدًا، بل ليُعيدكِ إلى ما هو أعمق فيكِ.\nالنداء صامت، لكنه مستمر.'
+    }
+  }
+];
+
+let gateIdx = 0, qIdx = 0;
+let gateScores = {};
+let unlockDeep = false;
+
+function switchTo(id) {
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo(0, 0);
+}
+
+function startGame() {
+  gateIdx = 0; qIdx = 0;
+  gateScores = {body:0, emotion:0, mind:0, self:0, spirit:0};
+  unlockDeep = false;
+  renderProgress();
+  renderQuestion();
+  switchTo('gate-screen');
+}
+
+function renderProgress() {
+  const wrap = document.getElementById('progress');
+  wrap.innerHTML = '';
+  GATES.forEach((g, i) => {
+    const dot = document.createElement('div');
+    dot.className = 'prog-dot' + (i < gateIdx ? ' done' : i === gateIdx ? ' active' : '');
+    dot.style.setProperty('--gc', g.color);
+    wrap.appendChild(dot);
+  });
+}
+
+function renderQuestion() {
+  const gate = GATES[gateIdx];
+  const q = gate.questions[qIdx];
+  const screen = document.getElementById('gate-screen');
+  const content = document.getElementById('gate-content');
+
+  screen.style.setProperty('--gc', gate.color);
+  screen.style.setProperty('--gc-rgb', gate.rgb);
+
+  const ordinals = ['الأولى','الثانية','الثالثة','الرابعة','الخامسة'];
+  const qLabel = qIdx === 0 ? 'الموقف الأول' : 'الموقف الثاني';
+
+  content.style.opacity = '0';
+  content.style.transform = 'translateY(14px)';
+
+  content.innerHTML = `
+    <div class="gate-label">
+      <span class="gate-icon-big">${gate.icon}</span>
+      <div>
+        <div class="gate-name-txt">${gate.label}</div>
+        <div class="gate-num-txt">البوابة ${ordinals[gateIdx]} · ${qLabel}</div>
+      </div>
+    </div>
+    <div class="situation-card">
+      <div class="situation-label">الموقف</div>
+      <div class="situation-text">${q.text}</div>
+    </div>
+    <div class="choices-wrap">
+      ${q.choices.map(c => `
+        <button class="choice-btn" onclick="answer(${c.score})">
+          <span class="choice-dot"></span>${c.text}
+        </button>
+      `).join('')}
+    </div>`;
+
+  setTimeout(() => {
+    content.style.transition = 'all 0.4s ease';
+    content.style.opacity = '1';
+    content.style.transform = 'translateY(0)';
+  }, 40);
+}
+
+function answer(score) {
+  const gate = GATES[gateIdx];
+  gateScores[gate.id] += score;
+
+  if (qIdx === 0) {
+    qIdx = 1;
+    renderQuestion();
+  } else {
+    qIdx = 0;
+    gateIdx++;
+    if (gateIdx < GATES.length) {
+      renderProgress();
+      renderQuestion();
+    } else {
+      const fullCrossings = GATES.filter(g => gateScores[g.id] === 4).length;
+      unlockDeep = fullCrossings >= 3;
+      if (unlockDeep) {
+        switchTo('gate6-screen');
+      } else {
+        showResults();
+      }
+    }
+  }
+}
+
+function gate6Choose() {
+  switchTo('gate7-screen');
+}
+
+function showResults() {
+  const scored = GATES.map((g, i) => ({id: g.id, score: gateScores[g.id], order: i}));
+  const sorted = [...scored].sort((a, b) => b.score - a.score || a.order - b.order);
+
+  const inhabit = sorted[0].id;
+  const avoid   = sorted[sorted.length - 1].id;
+  const middle  = sorted.slice(1, sorted.length - 1).sort((a, b) => a.order - b.order);
+  const calling = middle[0].id;
+
+  const iG = GATES.find(g => g.id === inhabit);
+  const aG = GATES.find(g => g.id === avoid);
+  const cG = GATES.find(g => g.id === calling);
+
+  function fmt(txt) { return txt.replace(/\n/g, '<br>'); }
+
+  document.getElementById('results-content').innerHTML = `
+    <h2 class="results-title">خريطة أبعادكِ</h2>
+    <p class="results-sub">هذه ليست حكمًا. هي مرآة للحظة الحالية.</p>
+    <div class="result-cards" style="--c1:${iG.color};--c2:${aG.color};--c3:${cG.color}">
+      <div class="result-card">
+        <div class="result-type" style="color:${iG.color}">تسكنين هنا الآن</div>
+        <div class="result-dim" style="color:${iG.color}">${iG.icon} ${iG.label}</div>
+        <div class="result-text">${fmt(iG.results.inhabit)}</div>
+      </div>
+      <div class="result-card">
+        <div class="result-type" style="color:${aG.color}">تتجنّبينه</div>
+        <div class="result-dim" style="color:${aG.color}">${aG.icon} ${aG.label}</div>
+        <div class="result-text">${fmt(aG.results.avoid)}</div>
+      </div>
+      <div class="result-card">
+        <div class="result-type" style="color:${cG.color}">يناديكِ</div>
+        <div class="result-dim" style="color:${cG.color}">${cG.icon} ${cG.label}</div>
+        <div class="result-text">${fmt(cG.results.calling)}</div>
+      </div>
+    </div>
+    ${unlockDeep ? `
+    <div class="gate7-reveal">
+      <div class="g7r-label">🌌 رسالة البُعد السابع</div>
+      <div class="g7r-text">
+        من أنتِ حين لا تُعرّفين نفسكِ بأي شيء؟<br>
+        لا جسد يحمل، ولا شعور يضغط،<br>
+        ولا قصة تُروى، ولا خوف يُوجّه.<br><br>
+        فقط وجود.<br><br>
+        هذا البُعد لا يُسكن. يُزار فقط.<br>
+        وأنتِ زُرتِه.<br><br>
+        الآن يمكنكِ العودة،<br>
+        لكنكِ لن تعودي كما كنتِ.
+      </div>
+    </div>` : ''}
+    <div class="results-actions">
+      <button class="btn-restart" onclick="switchTo('intro')">↺ أعيد الرحلة</button>
+      <a href="/game.html" class="btn-games">← ألعاب أخرى</a>
+    </div>`;
+
+  switchTo('results-screen');
+}
+
+// Stars
+const starsEl = document.getElementById('stars');
+for (let i = 0; i < 160; i++) {
+  const s = document.createElement('div');
+  s.className = 'star';
+  const size = Math.random() * 2 + 0.4;
+  s.style.cssText = `width:${size}px;height:${size}px;top:${Math.random()*100}%;left:${Math.random()*100}%;--d:${(Math.random()*5+2).toFixed(1)}s;animation-delay:${(Math.random()*6).toFixed(1)}s`;
+  starsEl.appendChild(s);
+}
+
+// Navbar
+(function(){
+  var ham=document.getElementById("snHam"),mob=document.getElementById("snMob"),cls=document.getElementById("snClose");
+  if(!ham)return;
+  ham.addEventListener("click",function(){mob.classList.add("open");});
+  cls.addEventListener("click",function(){mob.classList.remove("open");});
+  mob.addEventListener("click",function(e){if(e.target===mob)mob.classList.remove("open");});
+})();
+function snClose2(){document.getElementById("snMob").classList.remove("open");}
+</script>
+</body>
+</html>

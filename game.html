@@ -5,7 +5,6 @@
 <link rel="icon" href="/favicon.ico">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ألعاب ممكنون — اعزيزة السباعي</title>
-<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3NTLD95974"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-3NTLD95974');</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3632866301435842" crossorigin="anonymous"></script>
@@ -23,224 +22,95 @@
 <link rel="canonical" href="https://azizasoubai.com/game.html">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
-:root {
-  --navy: #1a3a6b;
-  --blue: #1a3a6b;
-  --mid: #1a6abf;
-  --light: #2a8ad4;
-  --cream: #f0f6ff;
-  --white: #ffffff;
-  --text-dark: #0d2144;
-  --text-mid: #2a4a7a;
-  --text-light: #5a7a9a;
-  --border: rgba(26,106,191,0.18);
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body {
-  padding-top: 72px;
-  font-family: 'Tajawal', sans-serif;
-  background: linear-gradient(160deg, #e8f2ff 0%, #f0f6ff 40%, #e4eeff 100%);
-  color: var(--text-dark);
-  min-height: 100vh;
-  overflow-x: hidden;
-}
+:root{--blue:#1a6abf;--navy:#0d2144;--mid:#2a7ad4;--cream:#f0f6ff;--text:#0d2144;--text2:#3a5a8a;--text3:#6a8aaa;--border:rgba(26,106,191,0.14);--gold:#8a6e18;--gold-l:rgba(201,168,71,0.14);}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Tajawal',sans-serif;background:#f0f6ff;color:var(--text);min-height:100vh;overflow-x:hidden;padding-top:72px;}
 
-/* STARS */
-.stars { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
-.star { position: absolute; border-radius: 50%; background: rgba(26,106,191,0.15); animation: twinkle var(--d,3s) ease-in-out infinite alternate; }
-@keyframes twinkle { from { opacity: 0.2; transform: scale(1); } to { opacity: 0.6; transform: scale(1.4); } }
+/* NAV */
+.site-nav{position:fixed;top:0;width:100%;z-index:1000;background:rgba(240,246,255,0.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:14px 32px;display:flex;justify-content:space-between;align-items:center;}
+.site-nav-logo{font-family:'Amiri',serif;font-size:1.3rem;color:var(--blue);text-decoration:none;font-weight:700;}
+.site-nav-links{display:flex;gap:24px;list-style:none;}
+.site-nav-links a{color:var(--navy);text-decoration:none;font-size:14px;font-family:'Tajawal',sans-serif;transition:color 0.2s;}
+.site-nav-links a:hover{color:var(--blue);}
+.snHam{display:none;background:none;border:none;cursor:pointer;padding:4px;flex-direction:column;gap:5px;}
+.snHam span{width:22px;height:2px;background:var(--navy);border-radius:2px;display:block;}
+.site-mob{display:none;position:fixed;inset:0;background:rgba(240,246,255,0.99);z-index:2000;flex-direction:column;align-items:center;justify-content:center;gap:0;}
+.site-mob.open{display:flex;}
+.site-mob ul{list-style:none;text-align:center;width:100%;}
+.site-mob ul li{border-bottom:1px solid var(--border);}
+.site-mob ul li a{display:block;padding:16px 30px;color:var(--navy);text-decoration:none;font-family:'Tajawal',sans-serif;font-size:1.1rem;}
+.snClose{position:absolute;top:18px;left:20px;background:none;border:none;font-size:1.4rem;color:var(--text3);cursor:pointer;}
+@media(max-width:768px){.site-nav-links{display:none;}.snHam{display:flex;}.site-nav{padding:12px 20px;}}
 
-/* BACK BUTTON */
-.back-btn {
-  position: fixed; top: 20px; left: 20px; z-index: 100;
-  background: white; border: 1px solid var(--border); color: var(--mid);
-  padding: 10px 20px; border-radius: 50px; font-family: 'Tajawal', sans-serif;
-  font-size: 14px; cursor: pointer; text-decoration: none;
-  display: flex; align-items: center; gap: 8px;
-  box-shadow: 0 2px 12px rgba(26,106,191,0.1); transition: all 0.3s;
-}
-.back-btn:hover { background: var(--cream); border-color: var(--mid); }
+/* BG PARTICLES */
+.bg-dots{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;}
+.bg-dot{position:absolute;border-radius:50%;background:rgba(26,106,191,0.1);animation:twk var(--d,4s) ease-in-out infinite alternate;}
+@keyframes twk{from{opacity:0.15;transform:scale(1);}to{opacity:0.5;transform:scale(1.6);}}
 
 /* HERO */
-.hero { position: relative; z-index: 1; text-align: center; padding: 90px 20px 50px; }
-.hero-badge {
-  display: inline-block; background: rgba(26,106,191,0.1);
-  border: 1px solid rgba(26,106,191,0.25); color: var(--mid);
-  padding: 6px 20px; border-radius: 50px; font-size: 13px;
-  letter-spacing: 2px; margin-bottom: 20px; animation: fadeDown 0.8s ease both;
-}
-.hero h1 {
-  font-family: 'Amiri', serif; font-size: clamp(2.2rem, 6vw, 3.5rem);
-  color: var(--text-dark); margin-bottom: 16px; animation: fadeDown 0.9s ease both;
-}
-.hero h1 span { color: var(--mid); }
-.hero p {
-  font-size: clamp(1rem, 2.5vw, 1.15rem); color: var(--text-light);
-  max-width: 560px; margin: 0 auto 40px; line-height: 2; animation: fadeDown 1s ease both;
-}
-.hero-divider {
-  width: 80px; height: 2px;
-  background: linear-gradient(90deg, transparent, var(--mid), transparent);
-  margin: 0 auto; animation: fadeDown 1.1s ease both;
-}
-@keyframes fadeDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+.hero{position:relative;z-index:1;text-align:center;padding:70px 20px 40px;}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(26,106,191,0.08);border:1px solid var(--border);color:var(--blue);padding:6px 20px;border-radius:50px;font-size:12px;letter-spacing:2.5px;margin-bottom:22px;}
+.hero h1{font-family:'Amiri',serif;font-size:clamp(2.4rem,6vw,3.8rem);color:var(--navy);margin-bottom:14px;line-height:1.25;}
+.hero h1 em{font-style:normal;color:var(--blue);}
+.hero-sub{color:var(--text3);font-size:1rem;line-height:2;max-width:500px;margin:0 auto;}
 
-/* STATS */
-.stats-row {
-  position: relative; z-index: 1;
-  display: flex; justify-content: center; gap: 40px;
-  margin: 44px auto 0; padding: 0 20px; flex-wrap: wrap;
-}
-.stat-item { text-align: center; }
-.stat-num {
-  font-family: 'Amiri', serif; font-size: 2.2rem;
-  color: var(--mid); font-weight: 700; line-height: 1;
-}
-.stat-label { font-size: 12px; color: var(--text-light); letter-spacing: 1px; margin-top: 4px; }
+/* FEATURED */
+.featured-wrap{position:relative;z-index:1;max-width:900px;margin:40px auto 0;padding:0 20px;}
+.featured-label{text-align:center;font-size:11px;letter-spacing:3px;color:var(--gold);margin-bottom:16px;opacity:0.8;}
+.featured-card{display:flex;align-items:center;gap:28px;background:linear-gradient(135deg,#fefaf2 0%,#fdf8ef 60%,#faf4e8 100%);border:1px solid rgba(160,120,30,0.22);border-radius:24px;padding:36px 40px;text-decoration:none;transition:all 0.35s;position:relative;overflow:hidden;box-shadow:0 6px 32px rgba(160,120,30,0.09);}
+.featured-card::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 15% 50%,rgba(201,168,71,0.1),transparent 55%);pointer-events:none;}
+.featured-card:hover{transform:translateY(-5px);border-color:rgba(160,120,30,0.38);box-shadow:0 16px 48px rgba(160,120,30,0.14);}
+.featured-icon{font-size:64px;flex-shrink:0;position:relative;z-index:1;filter:drop-shadow(0 4px 12px rgba(160,120,30,0.25));animation:sway 5s ease-in-out infinite;}
+@keyframes sway{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+.featured-body{flex:1;position:relative;z-index:1;}
+.featured-tag{display:inline-block;background:rgba(160,120,30,0.1);border:1px solid rgba(160,120,30,0.22);color:var(--gold);padding:3px 14px;border-radius:50px;font-size:11px;letter-spacing:1.5px;margin-bottom:10px;}
+.featured-body h2{font-family:'Amiri',serif;font-size:1.9rem;color:#2a1a06;margin-bottom:8px;}
+.featured-body p{color:#7a6040;line-height:1.9;font-size:0.93rem;margin-bottom:0;}
+.featured-cta{flex-shrink:0;position:relative;z-index:1;background:linear-gradient(135deg,#c9a847,#a08030);color:#fff8e8;border:none;border-radius:50px;padding:13px 28px;font-family:'Tajawal',sans-serif;font-size:0.9rem;font-weight:700;white-space:nowrap;box-shadow:0 4px 16px rgba(160,120,30,0.22);transition:all 0.3s;cursor:pointer;}
+.featured-cta:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(160,120,30,0.32);}
+@media(max-width:650px){.featured-card{flex-direction:column;text-align:center;padding:28px 24px;}.featured-icon{font-size:52px;}.featured-body h2{font-size:1.6rem;}}
 
-/* GAMES SECTION */
-.games-section {
-  position: relative; z-index: 1;
-  max-width: 1020px; margin: 60px auto 0; padding: 0 20px 80px;
-}
-.section-title { text-align: center; margin-bottom: 52px; }
-.section-label {
-  display: inline-block; background: rgba(26,106,191,0.1);
-  border: 1px solid rgba(26,106,191,0.25); color: var(--mid);
-  padding: 6px 20px; border-radius: 50px; font-size: 12px;
-  letter-spacing: 3px; margin-bottom: 18px;
-}
-.section-title h2 {
-  font-family: 'Amiri', serif; font-size: clamp(1.9rem, 4vw, 2.7rem);
-  color: var(--text-dark); margin-bottom: 14px;
-}
-.section-title p { color: var(--text-light); font-size: 1rem; line-height: 2; max-width: 520px; margin: 0 auto; }
+/* SECTION */
+.games-section{position:relative;z-index:1;max-width:960px;margin:60px auto 0;padding:0 20px 80px;}
+.sec-head{text-align:center;margin-bottom:44px;}
+.sec-label{display:inline-block;background:rgba(26,106,191,0.08);border:1px solid var(--border);color:var(--blue);padding:5px 18px;border-radius:50px;font-size:11px;letter-spacing:2.5px;margin-bottom:14px;}
+.sec-head h2{font-family:'Amiri',serif;font-size:clamp(1.8rem,4vw,2.5rem);color:var(--navy);margin-bottom:10px;}
+.sec-head p{color:var(--text3);font-size:0.95rem;line-height:2;max-width:480px;margin:0 auto;}
 
 /* GRID */
-.games-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-}
+.games-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+@media(max-width:820px){.games-grid{grid-template-columns:repeat(2,1fr);gap:16px;}}
+@media(max-width:500px){.games-grid{grid-template-columns:1fr;}}
 
 /* CARD */
-.game-card {
-  background: white; border: 1px solid var(--border); border-radius: 24px;
-  padding: 0; position: relative; overflow: hidden; transition: all 0.35s;
-  box-shadow: 0 4px 20px rgba(26,106,191,0.06);
-}
-.game-card::after {
-  content: ''; position: absolute; inset: 0;
-  background: var(--card-glow, transparent); opacity: 0;
-  transition: opacity 0.35s; border-radius: 24px; pointer-events: none;
-}
-.card-accent {
-  height: 4px; width: 100%;
-}
-.card-body { padding: 1.7rem; }
-.game-card.active { cursor: pointer; }
-.game-card.active:hover { transform: translateY(-8px); border-color: rgba(26,106,191,0.3); box-shadow: 0 16px 50px rgba(26,106,191,0.13); }
-.game-card.active:hover::after { opacity: 1; }
-.game-card-icon { font-size: 42px; margin-bottom: 14px; display: block; }
-.game-card h3 { font-family: 'Amiri', serif; font-size: 1.22rem; color: var(--text-dark); margin-bottom: 10px; }
-.game-card p { font-size: 13px; color: var(--text-light); line-height: 1.9; margin-bottom: 18px; }
-
-/* ACTIVE BUTTON */
-.card-btn {
-  display: inline-flex; align-items: center; gap: 6px;
-  background: linear-gradient(135deg, var(--mid), var(--light));
-  color: white; padding: 9px 20px; border-radius: 50px;
-  font-size: 13px; font-weight: 700; text-decoration: none;
-  font-family: 'Tajawal', sans-serif; transition: all 0.3s;
-  box-shadow: 0 4px 14px rgba(26,106,191,0.2);
-}
-.card-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(26,106,191,0.32); }
-
-/* NEW BADGE */
-.new-badge {
-  position: absolute; top: 18px; left: 16px; z-index: 2;
-  background: linear-gradient(135deg, #ef4444, #f97316);
-  color: white; padding: 3px 11px; border-radius: 50px;
-  font-size: 11px; font-weight: 700; letter-spacing: 0.5px;
-}
-
-/* SOON BADGE */
-.soon-badge {
-  display: inline-flex; align-items: center; gap: 6px;
-  background: rgba(26,106,191,0.08); border: 1px solid rgba(26,106,191,0.2);
-  color: var(--mid); padding: 5px 14px; border-radius: 50px;
-  font-size: 12px; letter-spacing: 1px;
-}
-.pulse-dot {
-  width: 7px; height: 7px; background: var(--mid); border-radius: 50%;
-  animation: pulse 1.5s ease-in-out infinite; display: inline-block;
-}
-@keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(0.6); } }
+.gcard{background:#fff;border:1px solid var(--border);border-radius:22px;overflow:hidden;transition:all 0.32s;cursor:pointer;box-shadow:0 2px 14px rgba(26,106,191,0.05);}
+.gcard:hover{transform:translateY(-7px);box-shadow:0 14px 44px rgba(26,106,191,0.11);border-color:rgba(26,106,191,0.24);}
+.gcard-bar{height:4px;width:100%;}
+.gcard-body{padding:22px 20px 24px;}
+.gcard-icon{font-size:38px;display:block;margin-bottom:12px;}
+.gcard h3{font-family:'Amiri',serif;font-size:1.15rem;color:var(--navy);margin-bottom:9px;line-height:1.5;}
+.gcard p{font-size:12.5px;color:var(--text3);line-height:1.95;margin-bottom:16px;}
+.gcard-btn{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,var(--blue),var(--mid));color:#fff;padding:8px 18px;border-radius:50px;font-size:12.5px;font-weight:700;text-decoration:none;font-family:'Tajawal',sans-serif;transition:all 0.3s;box-shadow:0 3px 12px rgba(26,106,191,0.18);}
+.gcard-btn:hover{box-shadow:0 6px 20px rgba(26,106,191,0.3);}
+.new-badge{position:absolute;top:14px;left:14px;z-index:2;background:linear-gradient(135deg,#ef4444,#f97316);color:#fff;padding:3px 10px;border-radius:50px;font-size:10px;font-weight:700;letter-spacing:0.5px;}
+.gcard-wrap{position:relative;}
 
 /* NOTIFY */
-.notify-section { position: relative; z-index: 1; text-align: center; padding: 0 20px 100px; }
-.notify-box {
-  max-width: 560px; margin: 0 auto;
-  background: linear-gradient(135deg, #e8f2ff, #f0f6ff);
-  border: 1px solid rgba(26,106,191,0.2); border-radius: 28px; padding: 3rem 2.5rem;
-}
-.notify-box h3 { font-family: 'Amiri', serif; font-size: 1.8rem; color: var(--text-dark); margin-bottom: 12px; }
-.notify-box p { color: var(--text-mid); font-size: 15px; line-height: 2; margin-bottom: 24px; }
-.notify-btn {
-  display: inline-block; padding: 14px 40px;
-  background: linear-gradient(135deg, var(--mid), var(--light));
-  color: white; border-radius: 50px; font-family: 'Tajawal', sans-serif;
-  font-weight: 700; font-size: 16px; text-decoration: none;
-  transition: all 0.3s; box-shadow: 0 4px 24px rgba(26,106,191,0.25);
-}
-.notify-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 40px rgba(26,106,191,0.35); }
+.notify{position:relative;z-index:1;text-align:center;padding:0 20px 90px;}
+.notify-box{max-width:520px;margin:0 auto;background:#fff;border:1px solid var(--border);border-radius:28px;padding:3rem 2.5rem;box-shadow:0 4px 24px rgba(26,106,191,0.07);}
+.notify-box h3{font-family:'Amiri',serif;font-size:1.75rem;color:var(--navy);margin-bottom:10px;}
+.notify-box p{color:var(--text2);font-size:14.5px;line-height:2.1;margin-bottom:24px;}
+.notify-btn{display:inline-block;padding:13px 38px;background:linear-gradient(135deg,var(--blue),var(--mid));color:#fff;border-radius:50px;font-family:'Tajawal',sans-serif;font-weight:700;font-size:15px;text-decoration:none;transition:all 0.3s;box-shadow:0 4px 20px rgba(26,106,191,0.22);}
+.notify-btn:hover{transform:translateY(-3px);box-shadow:0 10px 36px rgba(26,106,191,0.32);}
 
 /* FOOTER */
-.footer { position: relative; z-index: 1; text-align: center; padding: 30px; border-top: 1px solid var(--border); color: var(--text-light); font-size: 13px; }
-.footer a { color: var(--mid); text-decoration: none; }
-
-@media (max-width: 820px) {
-  .games-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
-}
-@media (max-width: 500px) {
-  .games-grid { grid-template-columns: 1fr; }
-  .notify-box { padding: 2rem 1.5rem; }
-  .stats-row { gap: 28px; }
-}
-  /* === SITE NAV === */
-  .site-nav{position:fixed;top:0;width:100%;z-index:1000;background:rgba(240,246,255,0.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(26,106,191,0.2);padding:14px 32px;display:flex;justify-content:space-between;align-items:center;}
-  .site-nav-logo{font-family:'Amiri',serif;font-size:1.3rem;color:#1a6abf;text-decoration:none;letter-spacing:1px;}
-  .site-nav-links{display:flex;gap:24px;list-style:none;margin:0;padding:0;}
-  .site-nav-links a{color:#1a3a6b;text-decoration:none;font-family:'Tajawal',sans-serif;font-size:0.9rem;font-weight:500;transition:color 0.3s;}
-  .site-nav-links a:hover{color:#1a6abf;}
-  .site-nav-ham{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;}
-  .site-nav-ham span{width:22px;height:2px;background:#1a3a6b;border-radius:2px;display:block;}
-  .site-mob{display:none;position:fixed;inset:0;background:rgba(240,246,255,0.98);backdrop-filter:blur(16px);z-index:1050;flex-direction:column;align-items:center;justify-content:center;}
-  .site-mob.open{display:flex;}
-  .site-mob ul{list-style:none;padding:0;margin:0;text-align:center;width:100%;}
-  .site-mob ul li{border-bottom:1px solid rgba(26,106,191,0.1);}
-  .site-mob ul li a{display:block;padding:16px 30px;color:#0d2144;text-decoration:none;font-family:'Tajawal',sans-serif;font-size:1.1rem;font-weight:500;}
-  .site-mob-close{position:absolute;top:18px;left:20px;background:none;border:none;font-size:1.4rem;color:#4a6fa5;cursor:pointer;font-family:'Tajawal',sans-serif;}
-  @media(max-width:768px){.site-nav-links{display:none;}.site-nav-ham{display:flex;}.site-nav{padding:12px 20px;}}
-
-/* FEATURED CARD */
-.featured-wrap{max-width:1020px;margin:48px auto 0;padding:0 20px;}
-.featured-label{text-align:center;font-size:12px;letter-spacing:2px;color:var(--text-light);margin-bottom:20px;}
-.featured-card{background:linear-gradient(135deg,#0d0a04 0%,#1a1200 50%,#0a0d04 100%);border:1px solid rgba(201,168,71,0.28);border-radius:24px;padding:36px;display:flex;justify-content:space-between;align-items:center;gap:24px;cursor:pointer;transition:all 0.35s;position:relative;overflow:hidden;text-decoration:none;}
-.featured-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 20% 50%,rgba(201,168,71,0.1),transparent 60%);pointer-events:none;}
-.featured-card:hover{transform:translateY(-5px);border-color:rgba(201,168,71,0.52);box-shadow:0 20px 60px rgba(201,168,71,0.12);}
-.featured-icon{font-size:58px;filter:drop-shadow(0 0 20px rgba(201,168,71,0.6));flex-shrink:0;}
-.featured-info{flex:1;position:relative;z-index:1;}
-.featured-info h2{font-family:'Amiri',serif;font-size:1.8rem;color:#e2eaff;margin-bottom:8px;}
-.featured-info p{color:#7a8aaa;line-height:1.9;font-size:0.93rem;margin-bottom:14px;}
-.featured-badge{display:inline-block;background:rgba(201,168,71,0.1);border:1px solid rgba(201,168,71,0.28);color:#c9a847;padding:4px 14px;border-radius:50px;font-size:11px;letter-spacing:1px;}
-.featured-cta{background:rgba(201,168,71,0.14);border:1px solid rgba(201,168,71,0.38);color:#c9a847;padding:12px 26px;border-radius:50px;font-family:'Tajawal',sans-serif;font-size:0.93rem;white-space:nowrap;transition:all 0.3s;text-decoration:none;position:relative;z-index:1;}
-.featured-cta:hover{background:rgba(201,168,71,0.26);}
-@media(max-width:640px){.featured-card{flex-direction:column;text-align:center;padding:28px 20px;}.featured-icon{font-size:48px;}.featured-info h2{font-size:1.5rem;}}
+.footer{position:relative;z-index:1;text-align:center;padding:28px;border-top:1px solid var(--border);color:var(--text3);font-size:13px;}
+.footer a{color:var(--blue);text-decoration:none;}
 </style>
 </head>
 <body>
+
 <nav class="site-nav">
   <a href="/" class="site-nav-logo">اعزيزة السباعي</a>
   <ul class="site-nav-links">
@@ -252,155 +122,134 @@ body {
     <li><a href="/karasa">الكراسة</a></li>
     <li><a href="/#contact">تواصل</a></li>
   </ul>
-  <button class="site-nav-ham" id="snHam" aria-label="القائمة">
+  <button class="snHam" id="snHam" aria-label="القائمة">
     <span></span><span></span><span></span>
   </button>
 </nav>
 <div class="site-mob" id="snMob">
-  <button class="site-mob-close" id="snClose">✕</button>
+  <button class="snClose" id="snClose">✕</button>
   <ul>
-    <li><a href="/" onclick="snClose2()">الرئيسية</a></li>
-    <li><a href="/about.html" onclick="snClose2()">من أنا</a></li>
-    <li><a href="/minhaj.html" onclick="snClose2()">المنهج</a></li>
-    <li><a href="/articles.html" onclick="snClose2()">المدونة</a></li>
-    <li><a href="/book111.html" onclick="snClose2()">الكتاب</a></li>
-    <li><a href="/isdaraat.html" onclick="snClose2()">الإصدارات</a></li>
-    <li><a href="/karasa" onclick="snClose2()">الكراسة</a></li>
-    <li><a href="/#contact" onclick="snClose2()">تواصل</a></li>
+    <li><a href="/" onclick="snC()">الرئيسية</a></li>
+    <li><a href="/about.html" onclick="snC()">من أنا</a></li>
+    <li><a href="/minhaj.html" onclick="snC()">المنهج</a></li>
+    <li><a href="/articles.html" onclick="snC()">المدونة</a></li>
+    <li><a href="/book111.html" onclick="snC()">الكتاب</a></li>
+    <li><a href="/isdaraat.html" onclick="snC()">الإصدارات</a></li>
+    <li><a href="/karasa" onclick="snC()">الكراسة</a></li>
+    <li><a href="/#contact" onclick="snC()">تواصل</a></li>
   </ul>
 </div>
 
+<div class="bg-dots" id="bgDots"></div>
 
-<div class="stars" id="stars"></div>
-
-
+<!-- HERO -->
 <div class="hero">
-  <div class="hero-badge">✦ عالم ممكنون التفاعلي ✦</div>
-  <h1>ألعاب <span>ممكنون</span></h1>
-  <p>تجارب تفاعلية عميقة — كل لعبة هي رحلة داخل طبقة جديدة من ذاتك</p>
-  <div class="hero-divider"></div>
+  <div class="hero-eyebrow">✦ عالم ممكنون التفاعلي ✦</div>
+  <h1>ألعاب <em>ممكنون</em></h1>
+  <p class="hero-sub">تجارب تفاعلية عميقة — كل لعبة رحلة داخل طبقة جديدة من ذاتك</p>
 </div>
 
-<div class="stats-row">
-  <div class="stat-item">
-    <div class="stat-num">7</div>
-    <div class="stat-label">تجارب</div>
-  </div>
-  <div class="stat-item">
-    <div class="stat-num">5</div>
-    <div class="stat-label">أبعاد</div>
-  </div>
-  <div class="stat-item">
-    <div class="stat-num">∞</div>
-    <div class="stat-label">اكتشاف</div>
-  </div>
-</div>
-
-<!-- FEATURED: حصاد العام -->
+<!-- FEATURED -->
 <div class="featured-wrap">
-  <div class="featured-label">◈ التجربة المميزة ◈</div>
+  <p class="featured-label">◈ التجربة المميزة ◈</p>
   <a href="/hasad.html" class="featured-card">
     <span class="featured-icon">🌾</span>
-    <div class="featured-info">
+    <div class="featured-body">
+      <span class="featured-tag">تأمل سنوي · يتجدد كل عام</span>
       <h2>حصاد العام</h2>
-      <p>تأمل سنوي عميق — اكتشف درس هذا العام، وما نضج فيك، وكلمتك للعام القادم</p>
-      <span class="featured-badge">تأمل سنوي · 10 أسئلة · يتجدد كل عام</span>
+      <p>عشر لحظات تقف فيها وتسأل: ماذا عشت؟ — يكشف درس عامك وما نضج فيك وكلمتك للعام القادم</p>
     </div>
     <span class="featured-cta">ابدأ الحصاد ←</span>
   </a>
 </div>
 
+<!-- GAMES -->
 <div class="games-section">
-  <div class="section-title">
-    <div class="section-label">◈ ألعاب الاكتشاف ◈</div>
-    <h2>استكشفي طبقات ذاتكِ</h2>
-    <p>ادخلي إلى أعماق لا وعيكِ — تجارب تفاعلية تكشف ما لا تعرفينه عن نفسكِ</p>
+  <div class="sec-head">
+    <div class="sec-label">◈ ألعاب الاكتشاف ◈</div>
+    <h2>استكشف طبقات ذاتك</h2>
+    <p>تجارب تفاعلية تكشف ما لا تعرفه عن نفسك — من الجروح الأولى إلى الكود الداخلي</p>
   </div>
 
   <div class="games-grid">
 
-    <!-- خريطة الجروح السبعة -->
-    <div class="game-card active"
-         style="--card-glow: radial-gradient(circle at 50% 0%, rgba(139,92,246,0.13), transparent 70%)"
-         onclick="location.href='/wounds.html'">
-      <div class="card-accent" style="background: linear-gradient(90deg, #8b5cf6, #a78bfa)"></div>
-      <div class="card-body">
-        <span class="game-card-icon">🪬</span>
-        <h3>خريطة الجروح السبعة</h3>
-        <p>اكتشف أي الجروح الأولى تتحكم في قراراتك اليوم — رحلة في عمق اللاوعي</p>
-        <a href="/wounds.html" class="card-btn" onclick="event.stopPropagation()">🎯 ابدأ الاختبار</a>
+    <div class="gcard-wrap">
+      <div class="gcard" onclick="location.href='/wounds.html'">
+        <div class="gcard-bar" style="background:linear-gradient(90deg,#8b5cf6,#a78bfa)"></div>
+        <div class="gcard-body">
+          <span class="gcard-icon">🪬</span>
+          <h3>خريطة الجروح السبعة</h3>
+          <p>اكتشف أي الجروح الأولى تتحكم في قراراتك اليوم — رحلة في عمق اللاوعي</p>
+          <a href="/wounds.html" class="gcard-btn" onclick="event.stopPropagation()">ابدأ الاختبار</a>
+        </div>
       </div>
     </div>
 
-    <!-- مرآة الأنماط الخفية -->
-    <div class="game-card active"
-         style="--card-glow: radial-gradient(circle at 50% 0%, rgba(20,184,166,0.13), transparent 70%)"
-         onclick="location.href='/patterns.html'">
-      <div class="card-accent" style="background: linear-gradient(90deg, #14b8a6, #2dd4bf)"></div>
-      <div class="card-body">
-        <span class="game-card-icon">🌊</span>
-        <h3>مرآة الأنماط الخفية</h3>
-        <p>اكشف الأنماط المتكررة في علاقاتك وحياتك — ولماذا تجذب ما تجذبه</p>
-        <a href="/patterns.html" class="card-btn" onclick="event.stopPropagation()">🎯 ابدأ الاختبار</a>
+    <div class="gcard-wrap">
+      <div class="gcard" onclick="location.href='/patterns.html'">
+        <div class="gcard-bar" style="background:linear-gradient(90deg,#14b8a6,#2dd4bf)"></div>
+        <div class="gcard-body">
+          <span class="gcard-icon">🌊</span>
+          <h3>مرآة الأنماط الخفية</h3>
+          <p>اكشف الأنماط المتكررة في علاقاتك وحياتك — ولماذا تجذب ما تجذبه</p>
+          <a href="/patterns.html" class="gcard-btn" onclick="event.stopPropagation()">ابدأ الاختبار</a>
+        </div>
       </div>
     </div>
 
-    <!-- بوصلة الروح -->
-    <div class="game-card active"
-         style="--card-glow: radial-gradient(circle at 50% 0%, rgba(201,168,76,0.13), transparent 70%)"
-         onclick="location.href='/compass.html'">
-      <div class="card-accent" style="background: linear-gradient(90deg, #b8860b, #d4a017)"></div>
-      <div class="card-body">
-        <span class="game-card-icon">🧭</span>
-        <h3>بوصلة الروح</h3>
-        <p>أين أنت في رحلتك الروحية الآن؟ اكتشف البُعد الذي تحتاجه في هذه المرحلة</p>
-        <a href="/compass.html" class="card-btn" onclick="event.stopPropagation()">🧭 ابدأ الرحلة</a>
+    <div class="gcard-wrap">
+      <div class="gcard" onclick="location.href='/compass.html'">
+        <div class="gcard-bar" style="background:linear-gradient(90deg,#c9a847,#e0bc5a)"></div>
+        <div class="gcard-body">
+          <span class="gcard-icon">🧭</span>
+          <h3>بوصلة الروح</h3>
+          <p>أين أنت في رحلتك الآن؟ اكتشف البُعد الذي تحتاجه في هذه المرحلة</p>
+          <a href="/compass.html" class="gcard-btn" onclick="event.stopPropagation()">ابدأ الرحلة</a>
+        </div>
       </div>
     </div>
 
-    <!-- كود الشخصية العميقة -->
-    <div class="game-card active"
-         style="--card-glow: radial-gradient(circle at 50% 0%, rgba(239,68,68,0.13), transparent 70%)"
-         onclick="location.href='/personality.html'">
-      <div class="card-accent" style="background: linear-gradient(90deg, #ef4444, #f97316)"></div>
-      <div class="card-body">
-        <span class="game-card-icon">🧬</span>
-        <h3>كود الشخصية العميقة</h3>
-        <p>ما هو الكود الذي يُشغّل شخصيتك؟ تجربة تكشف تركيبتك الداخلية الفريدة</p>
-        <a href="/personality.html" class="card-btn" onclick="event.stopPropagation()">🧬 اكتشف كودك</a>
+    <div class="gcard-wrap">
+      <div class="gcard" onclick="location.href='/personality.html'">
+        <div class="gcard-bar" style="background:linear-gradient(90deg,#ef4444,#f97316)"></div>
+        <div class="gcard-body">
+          <span class="gcard-icon">🧬</span>
+          <h3>كود الشخصية العميقة</h3>
+          <p>ما هو الكود الذي يُشغّل شخصيتك؟ تجربة تكشف تركيبتك الداخلية الفريدة</p>
+          <a href="/personality.html" class="gcard-btn" onclick="event.stopPropagation()">اكتشف كودك</a>
+        </div>
       </div>
     </div>
 
-    <!-- رحلة الطفل الداخلي -->
-    <div class="game-card active" style="--card-glow: radial-gradient(circle at 50% 0%, rgba(59,130,246,0.13), transparent 70%)" onclick="location.href='/innerchild.html'">
-      <div class="card-accent" style="background: linear-gradient(90deg, #3b82f6, #60a5fa)"></div>
-      <div class="card-body">
-        <span class="game-card-icon">🌱</span>
-        <h3>طفلك الداخلي</h3>
-        <p>اكتشف القانون الخفي الذي بناه طفلك ليحمي نفسه — وكيف لا يزال يحكم حياتك اليوم</p>
-        <a href="/innerchild.html" class="card-btn" onclick="event.stopPropagation()">🌱 ابدأ الاختبار</a>
+    <div class="gcard-wrap">
+      <div class="gcard" onclick="location.href='/innerchild.html'">
+        <div class="gcard-bar" style="background:linear-gradient(90deg,#3b82f6,#60a5fa)"></div>
+        <div class="gcard-body">
+          <span class="gcard-icon">🌱</span>
+          <h3>طفلك الداخلي</h3>
+          <p>اكتشف القانون الخفي الذي بناه طفلك ليحمي نفسه — وكيف لا يزال يحكم حياتك اليوم</p>
+          <a href="/innerchild.html" class="gcard-btn" onclick="event.stopPropagation()">ابدأ الاختبار</a>
+        </div>
       </div>
     </div>
 
-    <!-- من أنت في الكون -->
-    <div class="game-card active"
-         style="--card-glow: radial-gradient(circle at 50% 0%, rgba(99,102,241,0.13), transparent 70%)"
-         onclick="location.href='/cosmos.html'">
-      <div class="card-accent" style="background: linear-gradient(90deg, #6366f1, #818cf8)"></div>
-      <div class="card-body">
-        <span class="game-card-icon">🌌</span>
-        <h3>من أنت في الكون؟</h3>
-        <p>١٢ سؤال يكشف عنصرك الكوني — من أي طينة صُنعت وما هي طبيعتك الحقيقية</p>
-        <a href="/cosmos.html" class="card-btn" onclick="event.stopPropagation()">🌌 اكتشف عنصرك</a>
+    <div class="gcard-wrap">
+      <div class="gcard" onclick="location.href='/cosmos.html'">
+        <div class="gcard-bar" style="background:linear-gradient(90deg,#6366f1,#818cf8)"></div>
+        <div class="gcard-body">
+          <span class="gcard-icon">🌌</span>
+          <h3>من أنت في الكون؟</h3>
+          <p>١٢ سؤال يكشف عنصرك الكوني — من أي طينة صُنعت وما هي طبيعتك الحقيقية</p>
+          <a href="/cosmos.html" class="gcard-btn" onclick="event.stopPropagation()">اكتشف عنصرك</a>
+        </div>
       </div>
     </div>
-
 
   </div>
 </div>
 
-<!-- Notify -->
-<div class="notify-section">
+<!-- NOTIFY -->
+<div class="notify">
   <div class="notify-box">
     <h3>كن أول من يدخل</h3>
     <p>انضم لقناة طريق النور على تيليغرام — ستعلم قبل الجميع عند إطلاق كل لعبة جديدة</p>
@@ -413,24 +262,12 @@ body {
 </div>
 
 <script>
-const starsEl = document.getElementById('stars');
-for (let i = 0; i < 120; i++) {
-  const s = document.createElement('div');
-  s.className = 'star';
-  const size = Math.random() * 2.5 + 0.5;
-  s.style.cssText = `width:${size}px;height:${size}px;top:${Math.random()*100}%;left:${Math.random()*100}%;--d:${(Math.random()*4+2).toFixed(1)}s;animation-delay:${(Math.random()*4).toFixed(1)}s`;
-  starsEl.appendChild(s);
-}
-</script>
-<script>
-(function(){
-  var ham=document.getElementById("snHam"),mob=document.getElementById("snMob"),cls=document.getElementById("snClose");
-  if(!ham)return;
-  ham.addEventListener("click",function(){mob.classList.add("open");});
-  cls.addEventListener("click",function(){mob.classList.remove("open");});
-  mob.addEventListener("click",function(e){if(e.target===mob)mob.classList.remove("open");});
-})();
-function snClose2(){document.getElementById("snMob").classList.remove("open");}
+// BG dots
+const bd=document.getElementById('bgDots');
+for(let i=0;i<80;i++){const d=document.createElement('div');d.className='bg-dot';const s=Math.random()*3+1;d.style.cssText=`width:${s}px;height:${s}px;top:${Math.random()*100}%;left:${Math.random()*100}%;--d:${(Math.random()*5+2).toFixed(1)}s;animation-delay:${(Math.random()*5).toFixed(1)}s`;bd.appendChild(d);}
+// Nav
+(function(){var h=document.getElementById('snHam'),m=document.getElementById('snMob'),c=document.getElementById('snClose');if(!h)return;h.addEventListener('click',()=>m.classList.add('open'));c.addEventListener('click',()=>m.classList.remove('open'));m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('open');});})();
+function snC(){document.getElementById('snMob').classList.remove('open');}
 </script>
 </body>
 </html>

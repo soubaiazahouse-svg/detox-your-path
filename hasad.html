@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حصاد العام — اعزيزة السباعي</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3NTLD95974"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-3NTLD95974');</script>
+<meta name="description" content="حصاد العام — تأمل سنوي يكشف درس عامك وما نضج فيك وكلمة العام القادم.">
+<meta property="og:title" content="حصاد العام — اعزيزة السباعي">
+<meta property="og:description" content="كل عام يُكمل يترك شيئاً. عشر لحظات تقف فيها وتسأل: ماذا عشت؟">
+<meta property="og:url" content="https://azizasoubai.com/hasad.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://azizasoubai.com/aziza-photo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="حصاد العام — اعزيزة السباعي">
+<meta name="twitter:description" content="تأمل سنوي عميق. اكتشف ما تركه هذا العام في يديك.">
+<meta name="twitter:image" content="https://azizasoubai.com/aziza-photo.jpg">
+<link rel="canonical" href="https://azizasoubai.com/hasad.html">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+
+.site-nav{position:fixed;top:0;width:100%;z-index:1000;background:rgba(7,9,14,0.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,168,71,0.12);padding:14px 32px;display:flex;justify-content:space-between;align-items:center;}
+.site-nav-logo{font-family:'Amiri',serif;font-size:1.3rem;color:#e8dfc8;text-decoration:none;font-weight:700;}
+.site-nav-links{display:flex;gap:24px;list-style:none;}
+.site-nav-links a{color:#94a3c0;text-decoration:none;font-size:14px;font-family:'Tajawal',sans-serif;transition:color 0.2s;}
+.site-nav-links a:hover{color:#c9a847;}
+.snHam-btn{display:none;background:none;border:none;cursor:pointer;padding:4px;}
+.site-mob{display:none;position:fixed;inset:0;background:rgba(7,9,14,0.98);z-index:2000;flex-direction:column;align-items:center;justify-content:center;gap:28px;}
+.site-mob.open{display:flex;}
+.site-mob a{font-size:1.3rem;color:#e8dfc8;text-decoration:none;font-family:'Tajawal',sans-serif;}
+.snClose-btn{position:absolute;top:20px;left:20px;background:none;border:none;font-size:1.5rem;cursor:pointer;color:#94a3c0;}
+@media(max-width:768px){.site-nav-links{display:none;}.snHam-btn{display:block;}}
+@media(max-width:480px){.site-nav{padding:12px 20px;}}
+
+body{font-family:'Tajawal',sans-serif;background:#07090e;color:#e8dfc8;min-height:100vh;overflow-x:hidden;padding-top:72px;}
+
+#particles{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;}
+.particle{position:absolute;border-radius:50%;animation:drift var(--d,8s) ease-in-out infinite alternate;}
+@keyframes drift{from{opacity:0.07;transform:translateY(0);}to{opacity:0.45;transform:translateY(-28px);}}
+
+.screen{display:none;min-height:calc(100vh - 72px);padding:40px 16px 60px;position:relative;z-index:1;flex-direction:column;align-items:center;justify-content:center;}
+.screen.active{display:flex;animation:fadeUp 0.55s ease;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:translateY(0);}}
+
+/* ── INTRO ── */
+.intro-wrap{text-align:center;max-width:560px;width:100%;}
+.intro-icon{font-size:68px;display:block;margin:0 auto 26px;animation:breathe 5s ease-in-out infinite;filter:drop-shadow(0 0 22px rgba(201,168,71,0.45));}
+@keyframes breathe{0%,100%{transform:scale(1) translateY(0);}50%{transform:scale(1.07) translateY(-8px);}}
+.intro-badge{display:inline-block;background:rgba(201,168,71,0.09);border:1px solid rgba(201,168,71,0.22);color:#c9a847;padding:5px 18px;border-radius:50px;font-size:11px;letter-spacing:2.5px;margin-bottom:18px;}
+.intro-wrap h1{font-family:'Amiri',serif;font-size:clamp(2.4rem,7vw,3.6rem);color:#e8dfc8;margin-bottom:14px;line-height:1.3;}
+.intro-wrap h1 span{color:#c9a847;}
+.intro-desc{color:#6a7490;line-height:2.3;font-size:0.95rem;margin-bottom:30px;}
+.intro-quote{border:1px solid rgba(201,168,71,0.14);background:rgba(201,168,71,0.035);border-radius:18px;padding:26px 28px;margin:0 auto 32px;text-align:center;line-height:2.8;color:#8898b8;font-family:'Amiri',serif;font-size:1.05rem;}
+.start-btn{background:linear-gradient(135deg,#c9a847,#a08030);color:#07090e;border:none;border-radius:50px;padding:16px 50px;font-family:'Tajawal',sans-serif;font-size:1.05rem;font-weight:700;cursor:pointer;box-shadow:0 8px 28px rgba(201,168,71,0.28);transition:all 0.3s;letter-spacing:0.5px;}
+.start-btn:hover{transform:translateY(-3px);box-shadow:0 12px 36px rgba(201,168,71,0.42);}
+
+/* ── PROGRESS ── */
+.progress-wrap{display:flex;gap:7px;margin-bottom:32px;align-items:center;}
+.prog-dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,0.09);transition:all 0.4s;}
+.prog-dot.done{background:rgba(201,168,71,0.5);}
+.prog-dot.active{background:#c9a847;transform:scale(1.65);box-shadow:0 0 8px rgba(201,168,71,0.55);}
+
+/* ── QUESTION ── */
+.q-wrap{max-width:580px;width:100%;}
+.q-num{font-size:11px;letter-spacing:2.5px;color:rgba(201,168,71,0.55);margin-bottom:22px;text-align:center;}
+.q-card{background:rgba(255,255,255,0.025);border:1px solid rgba(255,255,255,0.07);border-radius:20px;padding:28px 26px 30px;margin-bottom:18px;}
+.q-text{font-family:'Amiri',serif;font-size:1.22rem;line-height:2.4;color:#cdd8ef;text-align:right;}
+.choices-wrap{display:flex;flex-direction:column;gap:11px;}
+.choice-btn{background:rgba(255,255,255,0.025);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:15px 18px;text-align:right;cursor:pointer;font-family:'Tajawal',sans-serif;font-size:0.93rem;color:#a0b0cc;transition:all 0.22s;display:flex;align-items:center;gap:12px;width:100%;}
+.choice-btn:hover{border-color:rgba(201,168,71,0.35);color:#e8dfc8;transform:translateX(-4px);background:rgba(201,168,71,0.06);}
+.choice-dot{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,0.14);flex-shrink:0;transition:background 0.22s;}
+.choice-btn:hover .choice-dot{background:#c9a847;}
+
+/* ── LOADING ── */
+.loading-wrap{text-align:center;}
+.loading-orb{font-size:52px;display:block;margin:0 auto 24px;animation:rotate-slow 8s linear infinite;filter:drop-shadow(0 0 16px rgba(201,168,71,0.4));}
+@keyframes rotate-slow{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
+.loading-text{font-family:'Amiri',serif;font-size:1.5rem;color:#c9a847;margin-bottom:20px;}
+.loading-dots{display:flex;gap:8px;justify-content:center;}
+.ld{width:7px;height:7px;border-radius:50%;background:#c9a847;animation:ldp 1.4s ease-in-out infinite;}
+.ld:nth-child(2){animation-delay:0.2s;}
+.ld:nth-child(3){animation-delay:0.4s;}
+@keyframes ldp{0%,100%{opacity:0.2;transform:scale(0.8);}50%{opacity:1;transform:scale(1.3);}}
+
+/* ── RESULTS ── */
+.results-wrap{max-width:620px;width:100%;text-align:center;}
+.results-title{font-family:'Amiri',serif;font-size:clamp(2rem,5vw,2.8rem);color:#e8dfc8;margin-bottom:6px;}
+.results-sub{color:#506070;font-size:0.88rem;margin-bottom:36px;letter-spacing:0.5px;}
+.result-cards{display:flex;flex-direction:column;gap:16px;margin-bottom:28px;text-align:right;}
+.result-card{background:rgba(255,255,255,0.025);border:1px solid rgba(255,255,255,0.065);border-radius:18px;padding:24px 24px 26px;opacity:0;animation:cardIn 0.65s ease forwards;}
+.result-card:nth-child(1){animation-delay:0.15s;}
+.result-card:nth-child(2){animation-delay:0.5s;}
+.result-card:nth-child(3){animation-delay:0.85s;}
+@keyframes cardIn{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:translateY(0);}}
+.card-label{font-size:11px;letter-spacing:2.5px;margin-bottom:9px;opacity:0.65;}
+.card-name{font-family:'Amiri',serif;font-size:1.55rem;margin-bottom:13px;}
+.card-text{font-size:0.9rem;line-height:2.3;color:#607080;}
+.word-big{font-family:'Amiri',serif;font-size:2.6rem;display:block;margin-bottom:14px;}
+.copy-wrap{margin-top:12px;}
+.copy-btn{background:none;border:1px solid currentColor;border-radius:50px;padding:7px 22px;font-family:'Tajawal',sans-serif;font-size:0.82rem;cursor:pointer;transition:all 0.3s;opacity:0.6;}
+.copy-btn:hover{opacity:1;background:rgba(255,255,255,0.05);}
+.results-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;padding-top:8px;}
+.btn-restart{background:rgba(201,168,71,0.1);border:1px solid rgba(201,168,71,0.24);color:#c9a847;border-radius:50px;padding:12px 26px;font-family:'Tajawal',sans-serif;font-size:0.93rem;cursor:pointer;transition:all 0.3s;}
+.btn-restart:hover{background:rgba(201,168,71,0.18);}
+.btn-games{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);color:#6a7490;border-radius:50px;padding:12px 26px;font-family:'Tajawal',sans-serif;font-size:0.93rem;text-decoration:none;transition:all 0.3s;display:inline-block;}
+.btn-games:hover{color:#e8dfc8;}
+
+@media(max-width:480px){
+  .q-card{padding:20px 18px;}
+  .intro-quote{padding:20px 18px;}
+  .word-big{font-size:2rem;}
+}
+</style>
+</head>
+<body>
+
+<div id="particles"></div>
+
+<nav class="site-nav">
+  <a href="/" class="site-nav-logo">اعزيزة السباعي</a>
+  <ul class="site-nav-links">
+    <li><a href="/about.html">من أنا</a></li>
+    <li><a href="/minhaj.html">المنهج</a></li>
+    <li><a href="/articles.html">المدونة</a></li>
+    <li><a href="/book111.html">الكتاب</a></li>
+    <li><a href="/isdaraat.html">الإصدارات</a></li>
+    <li><a href="/game.html">الألعاب</a></li>
+    <li><a href="/#contact">تواصل</a></li>
+  </ul>
+  <button class="snHam-btn" id="snHam" aria-label="القائمة">
+    <svg width="22" height="18" viewBox="0 0 22 18" fill="none">
+      <rect y="0" width="22" height="2.5" rx="1.25" fill="#c9a847"/>
+      <rect y="7.75" width="22" height="2.5" rx="1.25" fill="#c9a847"/>
+      <rect y="15.5" width="22" height="2.5" rx="1.25" fill="#c9a847"/>
+    </svg>
+  </button>
+</nav>
+<div class="site-mob" id="snMob">
+  <button class="snClose-btn" id="snClose">✕</button>
+  <a href="/" onclick="snClose2()">الرئيسية</a>
+  <a href="/about.html" onclick="snClose2()">من أنا</a>
+  <a href="/minhaj.html" onclick="snClose2()">المنهج</a>
+  <a href="/articles.html" onclick="snClose2()">المدونة</a>
+  <a href="/book111.html" onclick="snClose2()">الكتاب</a>
+  <a href="/isdaraat.html" onclick="snClose2()">الإصدارات</a>
+  <a href="/game.html" onclick="snClose2()">الألعاب</a>
+  <a href="/#contact" onclick="snClose2()">تواصل</a>
+</div>
+
+<!-- INTRO -->
+<div id="intro" class="screen active">
+  <div class="intro-wrap">
+    <span class="intro-icon">🌾</span>
+    <div class="intro-badge">تأمل سنوي</div>
+    <h1>حصاد <span>العام</span></h1>
+    <p class="intro-desc">ليس اختباراً. لا إجابات صحيحة وأخرى خاطئة.<br>عشر لحظات تقف فيها وتسأل: ماذا عشت؟</p>
+    <div class="intro-quote">
+      <p>كل عام يُكمل، يترك شيئاً.</p>
+      <p>درساً، هبةً، وكلمةً لما يأتي.</p>
+      <p>اليوم نقف عند ما أكمله هذا العام.</p>
+    </div>
+    <button class="start-btn" onclick="startGame()">ابدأ الحصاد</button>
+  </div>
+</div>
+
+<!-- QUESTION -->
+<div id="question-screen" class="screen">
+  <div class="progress-wrap" id="progress"></div>
+  <div class="q-wrap" id="q-content"></div>
+</div>
+
+<!-- LOADING -->
+<div id="loading-screen" class="screen">
+  <div class="loading-wrap">
+    <span class="loading-orb">✦</span>
+    <div class="loading-text">يُحضَّر حصادك</div>
+    <div class="loading-dots"><div class="ld"></div><div class="ld"></div><div class="ld"></div></div>
+  </div>
+</div>
+
+<!-- RESULTS -->
+<div id="results-screen" class="screen">
+  <div class="results-wrap" id="results-content"></div>
+</div>
+
+<script>
+const QUESTIONS = [
+  {
+    text: 'لو كان هذا العام شخصاً يقف أمامك الآن — ماذا تقول له؟',
+    choices: [
+      {text:'شكراً، علّمتني رغم كل شيء', L:'release', N:'joy'},
+      {text:'لم أكن مستعداً لك', L:'enough', N:'trust'},
+      {text:'لا أزال أحاول أن أفهمك', L:'presence', N:'focus'},
+      {text:'أتمنى لو استمعت لك أكثر', L:'roots', N:'connection'}
+    ]
+  },
+  {
+    text: 'ما الشيء الذي قلت له "لاحقاً" طوال هذا العام؟',
+    choices: [
+      {text:'الاعتناء بنفسي وراحتي', L:'enough', N:'rest'},
+      {text:'محادثة صعبة كانت تنتظر', L:'voice', N:'courage'},
+      {text:'قرار كنت أعرف في داخلي أنه الصح', L:'bounds', N:'trust'},
+      {text:'شيء كنت أحبه ونسيته وسط الزحام', L:'roots', N:'joy'}
+    ]
+  },
+  {
+    text: 'أي جملة كانت تصف حالك أكثر هذا العام؟',
+    choices: [
+      {text:'أحاول دائماً لكنه لا يكفي', L:'enough', N:'rest'},
+      {text:'أعطي من ما لم يتبقَّ عندي', L:'bounds', N:'rest'},
+      {text:'أنتظر أن يصبح كل شيء أوضح', L:'presence', N:'courage'},
+      {text:'أعرف ما أريد لكنني لم أقله', L:'voice', N:'courage'}
+    ]
+  },
+  {
+    text: 'في أي لحظة شعرت أنك أنت — بالكامل؟',
+    choices: [
+      {text:'في صمت منفرد لم أشرح لأحد فيه شيئاً', L:'roots', N:'rest'},
+      {text:'مع شخص رأى ما خلف الكلمات', L:'voice', N:'connection'},
+      {text:'حين أنجزت شيئاً كنت أخاف منه', L:'enough', N:'courage'},
+      {text:'لم أجد تلك اللحظة هذا العام', L:'presence', N:'joy'}
+    ]
+  },
+  {
+    text: 'ما الشيء الذي فقدته هذا العام؟',
+    choices: [
+      {text:'وهم كنت أعرف في داخلي أنه وهم', L:'release', N:'trust'},
+      {text:'علاقة أو شخص كنت أعتمد عليه', L:'bounds', N:'connection'},
+      {text:'جزء من صورتي عن نفسي', L:'roots', N:'focus'},
+      {text:'طاقة أو حماس كنت أعرفه', L:'enough', N:'rest'}
+    ]
+  },
+  {
+    text: 'ما الذي دافعت عنه كثيراً هذا العام؟',
+    choices: [
+      {text:'صورتي أمام الآخرين', L:'enough', N:'trust'},
+      {text:'قراراتي حين شعرت أن أحداً لا يفهمها', L:'bounds', N:'trust'},
+      {text:'علاقة كانت تكلّفني أكثر مما تعطيني', L:'release', N:'courage'},
+      {text:'حاجة داخلية خفتُ أن أُريها', L:'voice', N:'courage'}
+    ]
+  },
+  {
+    text: 'ما الذي لم تقله لأحد عن هذا العام؟',
+    choices: [
+      {text:'كم كنت متعباً في الحقيقة', L:'enough', N:'rest'},
+      {text:'لحظة كنت فيها فخوراً بصمت عميق', L:'enough', N:'joy'},
+      {text:'أنني كنت خائفاً وقررت رغم الخوف', L:'voice', N:'courage'},
+      {text:'أن شيئاً تغيّر فيّ لن يعود كما كان', L:'roots', N:'focus'}
+    ]
+  },
+  {
+    text: 'أي شيء وجدته هذا العام لم تكن تعرف أنك تبحث عنه؟',
+    choices: [
+      {text:'قدرة على الصمود أكبر مما كنت أظن', L:'enough', N:'trust'},
+      {text:'وضوح في ما يهمني وما لا يهمني', L:'bounds', N:'focus'},
+      {text:'لحظات من السلام لم أتوقعها', L:'roots', N:'rest'},
+      {text:'صوت بداخلي كان صادقاً حين سمعته', L:'voice', N:'connection'}
+    ]
+  },
+  {
+    text: 'لو عدت لبداية العام وعرفت ما تعرفه الآن — ماذا كنت ستفعل؟',
+    choices: [
+      {text:'أحمي نفسي وأعطيها الأولوية', L:'bounds', N:'courage'},
+      {text:'أعطيها راحة أكثر ومحاسبة أقل', L:'enough', N:'rest'},
+      {text:'أتكلم حين أريد الصمت لحماية نفسي', L:'voice', N:'courage'},
+      {text:'أعيش اللحظة أكثر وأفكر في المستقبل أقل', L:'presence', N:'joy'}
+    ]
+  },
+  {
+    text: 'حين تتخيل نفسك في نهاية العام القادم — ما الذي تريد أن تقوله لنفسك؟',
+    choices: [
+      {text:'أخيراً أخذت الراحة التي كنت أحتاجها', L:'enough', N:'rest'},
+      {text:'فعلت الشيء الذي كنت أؤجله', L:'bounds', N:'courage'},
+      {text:'كنت موجوداً فعلاً في ما عشته', L:'presence', N:'joy'},
+      {text:'وثقت في نفسي حين لم يكن واضحاً', L:'roots', N:'trust'}
+    ]
+  }
+];
+
+const LESSONS = {
+  bounds: {
+    name: 'الحدود',
+    color: '#d4845a',
+    lesson: 'درس عامك كان: الحدود.\n\nليس لأنك كنت ضعيفاً — بل لأنك كنت تعطي من مكان الخوف لا من مكان الاختيار. هذا العام، شيء ما طالبك بأن تعرف أين تنتهي أنت وأين يبدأ الآخر. أن تقول "لا" دون أن تعتذر. أن تحمي شيئاً ما بداخلك لأنه يستحق الحماية.\n\nالحدود لا تبني جداراً — تبني أرضاً تقف عليها.',
+    gift: 'نضج فيك شيء يعرف أين يقف.\nلا تُسمّيه قسوة — هو احترام الذات.\nتعلمت هذا العام أن المسافة أحياناً ليست بُعداً — هي وضوح.'
+  },
+  enough: {
+    name: 'الكفاية',
+    color: '#c9a847',
+    lesson: 'درس عامك كان: الكفاية.\n\nطوال هذا العام، كنت تثبت — ربما للآخرين، ربما لنفسك أكثر. لكن شيئاً ما بدأ يهمس: ماذا لو كنت كافياً قبل أن تُنجز؟ قبل أن تُثبت؟ قبل أن تصل؟\n\nهذا الهمس هو درس عامك. أنك لست مشروعاً يحتاج اكتمالاً. أنت كافٍ الآن، هنا، كما أنت.',
+    gift: 'بدأت تسمع صوتاً خافتاً يقول: أنت كافٍ.\nربما لم يصل بعد لكل غرف داخلك —\nلكنه هناك. وسماعه لأول مرة هو أثمن ما تأخذه.'
+  },
+  release: {
+    name: 'الإفراج',
+    color: '#5ba4a4',
+    lesson: 'درس عامك كان: الإفراج.\n\nحملت هذا العام شيئاً لم يعد ملكك — قصة قديمة، علاقة، توقع، صورة عن نفسك أصبحت ضيقة. وفي لحظة ما، أُجبرت أو اخترت أن تضعه.\n\nالإفراج لا يعني النسيان — يعني أن تقول: كان لك مكان في حياتي، وأنا أشكرك وأمضي.',
+    gift: 'أصبح قلبك أخف.\nليس لأن الحياة أصبحت أسهل —\nبل لأنك تعلمت أن تضع ما ليس ملكك.\nهذه الخفة ليست فراغاً — هي مساحة لما يأتي.'
+  },
+  voice: {
+    name: 'الصوت',
+    color: '#a06cb0',
+    lesson: 'درس عامك كان: الصوت.\n\nكم مرة عرفت الجواب وسكتّ؟ كم مرة أردت أن تقول شيئاً واخترت السلامة على الصدق؟\n\nهذا العام علّمك بطريقته أن صوتك ليس عبئاً على من حولك — هو جزء منك ينتظر أن يُسمع. ليس كل ما تقوله سيُقبل. لكن كل ما تكتمه يُثقل شيئاً فيك.',
+    gift: 'وجدت صوتك.\nليس كل الكلمات — لكن اللحظة التي قررت فيها\nأن ما تشعر به يستحق أن يُقال.\nتلك اللحظة ستبقى معك.'
+  },
+  presence: {
+    name: 'الحضور',
+    color: '#6b8ecf',
+    lesson: 'درس عامك كان: الحضور.\n\nكنت هنا، لكنك لم تكن هنا. جسدك في مكان، وأفكارك في أمس أو في غد. هذا العام طالبك بشيء صعب: أن تعيش اللحظة التي أنت فيها، لا التي تخطط لها أو التي تخشاها.\n\nالحضور ليس هدوءاً — هو شجاعة أن تكون في ما هو، كما هو.',
+    gift: 'تعلمت أن الحياة تحدث هنا، الآن —\nوليس في النسخة التي كنت تخطط لها.\nكل لحظة كنت فيها "هنا" فعلاً كانت هبة\nlم تعرف قيمتها في حينها.'
+  },
+  roots: {
+    name: 'الجذور',
+    color: '#7caa6b',
+    lesson: 'درس عامك كان: العودة إلى نفسك.\n\nفي خضم هذا العام، ابتعدت عن نفسك — ربما أسرعت، ربما جريت خلف ما يريده الآخرون، ربما نسيت كيف تبدو حين تكون بمفردك.\n\nالجذور لا تعني الثبات — تعني أنك تعرف أين ترجع. وهذا العام علّمك أين هو مكانك الحقيقي.',
+    gift: 'في وسط كل الضجيج، وجدت طريق العودة.\nعرفت كيف تبدو حين تكون أنت —\nلا حين تكون ما يريده الآخرون.\nهذه البوصلة الداخلية هي أثمن ما اكتسبته.'
+  }
+};
+
+const NEEDS = {
+  rest: {
+    name: 'الراحة',
+    color: '#7c9eb2',
+    text: 'ليست كسلاً، وليست هروباً.\n\nالراحة الحقيقية هي أن تؤمن أن الأشياء لن تنهار لو توقفت لحظة. أن تعطي نفسك إذن الوجود دون إنتاج.\n\nالعام القادم لن يطلب منك أن تعمل أكثر — سيطلب منك أن تتعلم كيف تكون.'
+  },
+  courage: {
+    name: 'الجرأة',
+    color: '#d4845a',
+    text: 'ليست غياب الخوف — هي أن تتحرك رغم الخوف.\n\nفي مكان ما بداخلك يوجد شيء ينتظر إذناً منك. لم تعطِه بعد. الجرأة ليست صوتاً عالياً — أحياناً هي قرار هادئ يُغيّر كل شيء.'
+  },
+  focus: {
+    name: 'التركيز',
+    color: '#c9a847',
+    text: 'ليس كل شيء يستحق طاقتك.\n\nالعام القادم سيطلب منك أن تختار: ما الذي تريده حقاً؟ ما الذي تبنيه؟ التركيز هو احترام وقتك وطاقتك — قول "لا" لكثير لتقول "نعم" لشيء واحد يهمّك.'
+  },
+  joy: {
+    name: 'الفرح',
+    color: '#c9a847',
+    text: 'ليس فرح الإنجاز — فرح الوجود.\n\nهناك أشياء صغيرة كنت تمر عليها وأنت تنظر بعيداً. العام القادم يدعوك لتُبطئ قليلاً وتلتقط ما يستحق.\n\nالفرح لا يُبحث عنه — يُلاحظ.'
+  },
+  trust: {
+    name: 'الثقة',
+    color: '#8b6ead',
+    text: 'ثقة في نفسك أولاً.\n\nفي أحكامك، في مشاعرك، في الطريق الذي تراه حتى لو لا يراه أحد غيرك. الثقة ليست يقيناً — هي أن تمشي رغم غياب اليقين.\n\nالعام القادم يحتاج منك أن تؤمن بنفسك بشكل لم تفعله من قبل.'
+  },
+  connection: {
+    name: 'الاتصال',
+    color: '#5ba4a4',
+    text: 'ليس عدد العلاقات — بل عمقها.\n\nفي مكان ما ابتعدت — عن شخص، عن نفسك، عن شيء كان يمنحك المعنى. العام القادم يدعوك للعودة. ليس بشكل مؤلم — بشكل هادئ.\n\nأن تقول: أنا هنا.'
+  }
+};
+
+const L_ORDER = ['bounds','enough','release','voice','presence','roots'];
+const N_ORDER = ['rest','courage','focus','joy','trust','connection'];
+
+let qIdx = 0;
+let lScores = {};
+let nScores = {};
+
+function switchTo(id) {
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo(0,0);
+}
+
+function startGame() {
+  qIdx = 0;
+  lScores = {bounds:0,enough:0,release:0,voice:0,presence:0,roots:0};
+  nScores = {rest:0,courage:0,focus:0,joy:0,trust:0,connection:0};
+  renderProgress();
+  renderQuestion();
+  switchTo('question-screen');
+}
+
+function renderProgress() {
+  const wrap = document.getElementById('progress');
+  wrap.innerHTML = '';
+  QUESTIONS.forEach((_,i) => {
+    const d = document.createElement('div');
+    d.className = 'prog-dot' + (i < qIdx ? ' done' : i === qIdx ? ' active' : '');
+    wrap.appendChild(d);
+  });
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[qIdx];
+  const content = document.getElementById('q-content');
+  content.style.opacity = '0';
+  content.style.transform = 'translateY(14px)';
+  content.innerHTML = `
+    <div class="q-num">السؤال ${qIdx+1} من ${QUESTIONS.length}</div>
+    <div class="q-card"><div class="q-text">${q.text}</div></div>
+    <div class="choices-wrap">${q.choices.map((c,i) => `
+      <button class="choice-btn" onclick="answer(${i})">
+        <span class="choice-dot"></span>${c.text}
+      </button>`).join('')}
+    </div>`;
+  setTimeout(() => {
+    content.style.transition = 'all 0.4s ease';
+    content.style.opacity = '1';
+    content.style.transform = 'translateY(0)';
+  }, 40);
+}
+
+function answer(ci) {
+  const c = QUESTIONS[qIdx].choices[ci];
+  lScores[c.L]++;
+  nScores[c.N]++;
+  qIdx++;
+  if (qIdx < QUESTIONS.length) {
+    renderProgress();
+    renderQuestion();
+  } else {
+    switchTo('loading-screen');
+    setTimeout(showResults, 2000);
+  }
+}
+
+function topKey(scores, order) {
+  return order.reduce((best, k) => scores[k] > scores[best] ? k : best, order[0]);
+}
+
+function fmt(t) { return t.replace(/\n\n/g,'<br><br>').replace(/\n/g,'<br>'); }
+
+function showResults() {
+  const lKey = topKey(lScores, L_ORDER);
+  const nKey = topKey(nScores, N_ORDER);
+  const lesson = LESSONS[lKey];
+  const need = NEEDS[nKey];
+
+  document.getElementById('results-content').innerHTML = `
+    <h2 class="results-title">حصاد عامك</h2>
+    <p class="results-sub">هذا ما تركه هذا العام في يديك</p>
+    <div class="result-cards">
+      <div class="result-card" style="border-right:3px solid ${lesson.color}">
+        <div class="card-label" style="color:${lesson.color}">◈ درس العام</div>
+        <div class="card-name" style="color:${lesson.color}">${lesson.name}</div>
+        <div class="card-text">${fmt(lesson.lesson)}</div>
+      </div>
+      <div class="result-card" style="border-right:3px solid ${lesson.color}">
+        <div class="card-label" style="color:${lesson.color}">◈ هبة العام</div>
+        <div class="card-name" style="color:${lesson.color}">ما نضج فيك</div>
+        <div class="card-text">${fmt(lesson.gift)}</div>
+      </div>
+      <div class="result-card" style="border-right:3px solid ${need.color}">
+        <div class="card-label" style="color:${need.color}">◈ كلمة العام القادم</div>
+        <span class="word-big" style="color:${need.color}">${need.name}</span>
+        <div class="card-text">${fmt(need.text)}</div>
+        <div class="copy-wrap">
+          <button class="copy-btn" style="color:${need.color}" onclick="copyWord('${need.name}')">احتفظ بكلمتك ✦</button>
+        </div>
+      </div>
+    </div>
+    <div class="results-actions">
+      <button class="btn-restart" onclick="switchTo('intro')">↺ أعيد الحصاد</button>
+      <a href="/game.html" class="btn-games">← ألعاب أخرى</a>
+    </div>`;
+  switchTo('results-screen');
+}
+
+function copyWord(w) {
+  const text = `كلمة عامي القادم: ${w} ✦\nazizasoubai.com`;
+  navigator.clipboard.writeText(text).catch(()=>{});
+  const btn = document.querySelector('.copy-btn');
+  if(btn){btn.textContent='تم النسخ ✓';setTimeout(()=>{btn.textContent='احتفظ بكلمتك ✦';},2200);}
+}
+
+// Particles
+const pEl = document.getElementById('particles');
+for(let i=0;i<90;i++){
+  const p=document.createElement('div');
+  p.className='particle';
+  const s=Math.random()*2+0.4;
+  const gold=Math.random()>0.55;
+  p.style.cssText=`width:${s}px;height:${s}px;top:${Math.random()*100}%;left:${Math.random()*100}%;background:${gold?'rgba(201,168,71,0.55)':'rgba(180,200,255,0.35)'};--d:${(Math.random()*9+4).toFixed(1)}s;animation-delay:${(Math.random()*8).toFixed(1)}s`;
+  pEl.appendChild(p);
+}
+
+// Navbar
+(function(){
+  var ham=document.getElementById("snHam"),mob=document.getElementById("snMob"),cls=document.getElementById("snClose");
+  if(!ham)return;
+  ham.addEventListener("click",function(){mob.classList.add("open");});
+  cls.addEventListener("click",function(){mob.classList.remove("open");});
+  mob.addEventListener("click",function(e){if(e.target===mob)mob.classList.remove("open");});
+})();
+function snClose2(){document.getElementById("snMob").classList.remove("open");}
+</script>
+</body>
+</html>
